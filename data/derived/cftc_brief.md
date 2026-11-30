@@ -1,7 +1,7 @@
 # CFTC positioning brief, week of 2026-11-17
 
 - Latest week in the data: 2026-11-17
-- Latest week that should be published by 2026-11-29: 2026-11-24
+- Latest week that should be published by 2026-11-30: 2026-11-24
 - Status: STALE
 
 | Market | Who | Net | Change from last week | Move bigger than % of past weekly moves | Net higher than % of past weeks | Net a year earlier | Flag |
