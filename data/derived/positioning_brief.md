@@ -1,21 +1,22 @@
 # Positioning brief, 2026-11-30 (U.S. Eastern)
 
-Stories counted: 138 (of 685 rows collected; the rest failed the relevance filter). This week (from 2026-11-30): 0 distinct stories; usual week (median of up to 12 earlier weeks): 8.5; reading: quieter than usual.
+Stories counted: 142 (of 702 rows collected; the rest failed the relevance filter). This week (from 2026-11-30): 2 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
 
 | Search | This week | Usual week |
 |---|---|---|
-| Prime brokerage data quoted in the press | 0 | 2.0 |
+| Prime brokerage data quoted in the press | 1 | 2.0 |
 | Reuters HEDGE FLOW column | 0 | 0.0 |
 | Goldman Hedge Fund Trend Monitor and VIP basket | 0 | 0.0 |
 | Morgan Stanley prime brokerage (MSPB) | 0 | 0.0 |
-| Weekly prime-desk leverage notes | 0 | 6.0 |
+| Weekly prime-desk leverage notes | 2 | 6.5 |
 | JPMorgan-sourced hedge fund data | 0 | 0.0 |
 
 ## Stories this week
 
 | Date | Outlet | Headline | Bank | Direction | Record-type wording |
 |---|---|---|---|---|---|
-| - | - | No stories this week | - | - | - |
+| 2026-11-30 | BigGo Finance | [After Betting on a Fed Rate Hike, Ackman Turns Dovish; Goldman Data Shows Hedge Funds Return as Net Buyers of US Stocks](https://news.google.com/rss/articles/CBMidkFVX3lxTE82bWx6akF3eWNncHAxdmlpWGpfMTVBSjNIS3RRZS1XRkh2X0FKVVZqUWhfUWZVUzhjOENzV1ZNcDhwb1BuSEtqcGVyMV9qRDdVR1FLVDh0T3l0dEhobjlvdkRLUEtjZVpENlJ2ZEFGS0c0SFM3TEE?oc=5) | Goldman Sachs | buying | - |
+| 2026-11-30 | Bloomberg.com | [Goldman Says Hedge Funds Return to Buying US Stocks After Month](https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1lsbmhvRXFrQXlSU3RLVjhRNHN3bVZGYkRPT2o1bFFXWU1qdkhXWU1Mbk9MMFhsdmJUUXlBeVJNbFlDQm52R0F0ZGM5WUU5NVBjbGU2ZTltc2w5a0ZOakotRHJaYW41ZGZQMDV1VXI0c1dpbGl1RE9KZkNiRWNyYTM3V2lOSXJQcFBWOUhZNUVpZVhIY2F2VzVqVmFHZTNXRnRsNC0wY2tjMEpoQ3FjWDA5R0U?oc=5) | Goldman Sachs | buying | - |
 
 ## Coming up (next 21 days)
 
