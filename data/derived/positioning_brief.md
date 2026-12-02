@@ -1,4 +1,4 @@
-# Positioning brief, 2026-11-30 (U.S. Eastern)
+# Positioning brief, 2026-12-01 (U.S. Eastern)
 
 Stories counted: 142 (of 702 rows collected; the rest failed the relevance filter). This week (from 2026-11-30): 2 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
 
@@ -22,7 +22,6 @@ Stories counted: 142 (of 702 rows collected; the rest failed the relevance filte
 
 | Dates | Event | Basis |
 |---|---|---|
-| 2026-11-23 to 2026-11-30 | Month-end rebalancing window: pension and index funds reset their stock and bond mix, and banks publish estimates of the buying or selling this forces | last 5 trading days of the month |
 | 2026-12-09 | Estimated: FINRA short interest published (shares sold short as of 2026-11-30) | estimate, 7 business days after settlement; FINRA's calendar governs |
 | 2026-12-18 | Quarterly options and futures expiry: stock-index contracts expire together, which can swing prices and trading volume | third Friday of March, June, September, December |
 

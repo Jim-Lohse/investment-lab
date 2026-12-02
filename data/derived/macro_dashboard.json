@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "headlines": [
   "The 2-year yield is 4.74% and is up 37 bp over 13 weeks; the 10-year is 4.93% and is up 15 bp.",
   "The 10-year pays 0.19 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
-  "Gold fund (GLD) is down 18.3% over 13 weeks and 14.1% lower than a year ago. Its latest 4-week move is larger than 96% of past 4-week moves, which is unusually large.",
+  "Gold fund (GLD) is down 18.7% over 13 weeks and 14.4% lower than a year ago. Its latest 4-week move is larger than 97% of past 4-week moves, which is unusually large.",
   "Hedge funds, WTI crude futures: net long (betting on a rise), lower than 97% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
   "Compared with the same period last year: Taiwan 45% higher; Korea 100% higher; Japan 20% higher (17% in U.S. dollars)."
  ],
@@ -2605,18 +2605,18 @@
     {
      "name": "Dollar fund (UUP)",
      "unit": "USD",
-     "as_of": "2026-11-30",
-     "value": 29.83,
+     "as_of": "2026-12-01",
+     "value": 29.91,
      "note": "Price including dividends.",
      "since": "2007-03-02",
      "rank_pct": 100,
      "changes": {
-      "4w": 2.4,
-      "13w": 6.23,
-      "52w": 9.87
+      "4w": 2.68,
+      "13w": 6.52,
+      "52w": 10.17
      },
      "change_kind": "pct",
-     "move4_rank_pct": 80,
+     "move4_rank_pct": 83,
      "chart": [
       [
        "2023-12-15",
@@ -3240,7 +3240,7 @@
       ],
       [
        "2026-12-04",
-       29.83
+       29.91
       ]
      ]
     },
@@ -4530,7 +4530,7 @@
     }
    ],
    "takeaway": [
-    "Dollar fund (UUP) is up 6.2% over 13 weeks and 9.9% higher than a year ago."
+    "Dollar fund (UUP) is up 6.5% over 13 weeks and 10.2% higher than a year ago."
    ]
   },
   {
@@ -4540,18 +4540,18 @@
     {
      "name": "Gold fund (GLD)",
      "unit": "USD",
-     "as_of": "2026-11-30",
-     "value": 332.15,
+     "as_of": "2026-12-01",
+     "value": 330.62,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 94,
      "changes": {
-      "4w": -10.84,
-      "13w": -18.34,
-      "52w": -14.05
+      "4w": -11.25,
+      "13w": -18.72,
+      "52w": -14.44
      },
      "change_kind": "pct",
-     "move4_rank_pct": 96,
+     "move4_rank_pct": 97,
      "chart": [
       [
        "2023-12-15",
@@ -5175,25 +5175,25 @@
       ],
       [
        "2026-12-04",
-       332.15
+       330.62
       ]
      ]
     },
     {
      "name": "Gold held by GLD",
      "unit": "tonnes",
-     "as_of": "2026-11-30",
-     "value": 1032.44,
+     "as_of": "2026-12-01",
+     "value": 1031.58,
      "note": "Money into or out of GLD, measured in gold held. Tested: money moving in or out tends to keep moving the same way for weeks.",
      "since": "2004-11-19",
      "rank_pct": 70,
      "changes": {
-      "4w": -0.86,
-      "13w": -1.86,
-      "52w": -1.7
+      "4w": -0.94,
+      "13w": -1.95,
+      "52w": -1.78
      },
      "change_kind": "pct",
-     "move4_rank_pct": 24,
+     "move4_rank_pct": 27,
      "chart": [
       [
        "2023-12-15",
@@ -5817,7 +5817,7 @@
       ],
       [
        "2026-12-04",
-       1032.44
+       1031.58
       ]
      ]
     },
@@ -6465,7 +6465,7 @@
     }
    ],
    "takeaway": [
-    "Gold fund (GLD) is down 18.3% over 13 weeks and 14.1% lower than a year ago. Its latest 4-week move is larger than 96% of past 4-week moves, which is unusually large.",
+    "Gold fund (GLD) is down 18.7% over 13 weeks and 14.4% lower than a year ago. Its latest 4-week move is larger than 97% of past 4-week moves, which is unusually large.",
     "Gold held by GLD is down 0.9% over 4 weeks: money flowing out."
    ]
   },
@@ -6476,18 +6476,18 @@
     {
      "name": "Oil fund (USO)",
      "unit": "USD",
-     "as_of": "2026-11-30",
-     "value": 137.47,
+     "as_of": "2026-12-01",
+     "value": 143.55,
      "note": "Price including dividends.",
      "since": "2006-04-14",
-     "rank_pct": 54,
+     "rank_pct": 55,
      "changes": {
-      "4w": -7.37,
-      "13w": -3.16,
-      "52w": 91.14
+      "4w": -3.27,
+      "13w": 1.12,
+      "52w": 99.6
      },
      "change_kind": "pct",
-     "move4_rank_pct": 60,
+     "move4_rank_pct": 28,
      "chart": [
       [
        "2023-12-15",
@@ -7111,7 +7111,7 @@
       ],
       [
        "2026-12-04",
-       137.47
+       143.55
       ]
      ]
     },
@@ -7759,7 +7759,7 @@
     }
    ],
    "takeaway": [
-    "Oil fund (USO) is down 3.2% over 13 weeks and 91.1% higher than a year ago.",
+    "Oil fund (USO) is up 1.1% over 13 weeks and 99.6% higher than a year ago.",
     "Hedge funds, WTI crude futures: net long (betting on a rise), lower than 97% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
@@ -7770,18 +7770,18 @@
     {
      "name": "S&P 500 fund (SPY)",
      "unit": "USD",
-     "as_of": "2026-11-30",
-     "value": 732.92,
+     "as_of": "2026-12-01",
+     "value": 739.05,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 98,
      "changes": {
-      "4w": -0.32,
-      "13w": -4.6,
-      "52w": 8.04
+      "4w": 0.51,
+      "13w": -3.8,
+      "52w": 8.94
      },
      "change_kind": "pct",
-     "move4_rank_pct": 6,
+     "move4_rank_pct": 9,
      "chart": [
       [
        "2023-12-15",
@@ -8405,25 +8405,25 @@
       ],
       [
        "2026-12-04",
-       732.92
+       739.05
       ]
      ]
     },
     {
      "name": "Nasdaq-100 fund (QQQ)",
      "unit": "USD",
-     "as_of": "2026-11-30",
-     "value": 658.15,
+     "as_of": "2026-12-01",
+     "value": 670.01,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 97,
      "changes": {
-      "4w": 0.31,
-      "13w": -8.36,
-      "52w": 5.72
+      "4w": 2.12,
+      "13w": -6.71,
+      "52w": 7.62
      },
      "change_kind": "pct",
-     "move4_rank_pct": 4,
+     "move4_rank_pct": 31,
      "chart": [
       [
        "2023-12-15",
@@ -9047,7 +9047,7 @@
       ],
       [
        "2026-12-04",
-       658.15
+       670.01
       ]
      ]
     },
@@ -11621,8 +11621,8 @@
     }
    ],
    "takeaway": [
-    "S&P 500 fund (SPY) is down 4.6% over 13 weeks and 8.0% higher than a year ago.",
-    "Nasdaq-100 fund (QQQ) is down 8.4% over 13 weeks and 5.7% higher than a year ago."
+    "S&P 500 fund (SPY) is down 3.8% over 13 weeks and 8.9% higher than a year ago.",
+    "Nasdaq-100 fund (QQQ) is down 6.7% over 13 weeks and 7.6% higher than a year ago."
    ]
   },
   {
@@ -11732,15 +11732,6 @@
    ],
    "stories": [
     {
-     "date": "2026-11-18",
-     "outlet": "Beinsure",
-     "title": "Hedge funds cut leverage at fastest pace since 2020 amid tech selloff",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWJzN0Z6V0YzbFZ4b1BSUF9Vb1Bzc1VmVEhWZ2thNG1qdUVSaHFSSUVrSFZoV2FSSWw3WEtJSHJXWHV0aTVNNE1uSkRNOUpYekNxdVphT25NRG55N0ZzcEZxbVZObnowUjFRY2FpTEg1TjVmZDhSbHFCeHJUZXd2SHVPMURqV0FKUmJ6ZmdR?oc=5",
-     "banks": "",
-     "direction": "selling",
-     "extreme": true
-    },
-    {
      "date": "2026-11-30",
      "outlet": "BigGo Finance",
      "title": "After Betting on a Fed Rate Hike, Ackman Turns Dovish; Goldman Data Shows Hedge Funds Return as Net Buyers of US Stocks",
@@ -11773,6 +11764,15 @@
      "title": "Morgan Stanley Says Hedge Funds See Trouble Ahead",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTjJNWEh3SkhoYXlXR282RFRqQ1BrN0hNU2UzcjFQTnQyclRkZ2NPNUp0YmlLb2kzSTZwVk5oRlZVdGlBNzZuc1hGdFFpX2kzSGFqTXIzTDBwRy1pRDJXS2dmbkhhN1hXNDhud1FNdG9vV0RuX0R5WlFrVHFnR3UtZW1mMllKek5JOHVFaEtjcU9Gb3JHbE9uZUlMUTJHTkhhSnE2V2t5Uy1wWk5RZnc?oc=5",
      "banks": "Morgan Stanley",
+     "direction": "",
+     "extreme": false
+    },
+    {
+     "date": "2026-11-24",
+     "outlet": "Seeking Alpha",
+     "title": "The 50 stocks that matter most to hedge funds - Goldman",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmZaUlhxVXFraVN4amttYmdXMWQzQzlGMGozS2ltcGIyYjdBNkhlbFNXSFYxQ1Z6dmlEdXlod1hELUUxM3NwNUFPbTNpazgyTkxiTDEtNWtNMlY5NmJKUkI3MGtGT19GNldEbi04YXdNVmdGYkc2bDNOUmtvQmhJU00xYTBvUGdHN1dtVGNCTlhOOHBVdXc?oc=5",
+     "banks": "Goldman Sachs",
      "direction": "",
      "extreme": false
     }
@@ -11808,8 +11808,7 @@
     }
    ],
    "takeaway": [
-    "2 distinct positioning stories this week: quieter than usual (a usual week has 9.5).",
-    "Record-type wording in the last two weeks: \"Hedge funds cut leverage at fastest pace since 2020 amid tech selloff\" (Beinsure, 2026-11-18)."
+    "2 distinct positioning stories this week: quieter than usual (a usual week has 9.5)."
    ]
   },
   {
