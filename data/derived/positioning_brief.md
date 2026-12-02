@@ -1,6 +1,6 @@
-# Positioning brief, 2026-12-01 (U.S. Eastern)
+# Positioning brief, 2026-12-02 (U.S. Eastern)
 
-Stories counted: 142 (of 702 rows collected; the rest failed the relevance filter). This week (from 2026-11-30): 2 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
+Stories counted: 142 (of 710 rows collected; the rest failed the relevance filter). This week (from 2026-11-30): 2 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
 
 | Search | This week | Usual week |
 |---|---|---|
