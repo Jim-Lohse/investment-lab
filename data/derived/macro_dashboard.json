@@ -3,7 +3,6 @@
  "headlines": [
   "The 2-year yield is 4.84% and is up 47 bp over 13 weeks; the 10-year is 5.06% and is up 28 bp.",
   "The 10-year pays 0.22 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
-  "Gold fund (GLD) is down 17.5% over 13 weeks and 13.2% lower than a year ago. Its latest 4-week move is larger than 95% of past 4-week moves, which is unusually large.",
   "Hedge funds, WTI crude futures: net long (betting on a rise), lower than 97% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
   "Compared with the same period last year: Taiwan 45% higher; Korea 100% higher; Japan 20% higher (17% in U.S. dollars)."
  ],
@@ -2605,18 +2604,18 @@
     {
      "name": "Dollar fund (UUP)",
      "unit": "USD",
-     "as_of": "2026-12-02",
-     "value": 29.96,
+     "as_of": "2026-12-03",
+     "value": 30.01,
      "note": "Price including dividends.",
      "since": "2007-03-02",
      "rank_pct": 100,
      "changes": {
-      "4w": 2.85,
-      "13w": 6.7,
-      "52w": 10.35
+      "4w": 3.02,
+      "13w": 6.87,
+      "52w": 10.53
      },
      "change_kind": "pct",
-     "move4_rank_pct": 85,
+     "move4_rank_pct": 87,
      "chart": [
       [
        "2023-12-15",
@@ -3240,7 +3239,7 @@
       ],
       [
        "2026-12-04",
-       29.96
+       30.01
       ]
      ]
     },
@@ -4530,7 +4529,7 @@
     }
    ],
    "takeaway": [
-    "Dollar fund (UUP) is up 6.7% over 13 weeks and 10.3% higher than a year ago."
+    "Dollar fund (UUP) is up 6.9% over 13 weeks and 10.5% higher than a year ago."
    ]
   },
   {
@@ -4540,18 +4539,18 @@
     {
      "name": "Gold fund (GLD)",
      "unit": "USD",
-     "as_of": "2026-12-02",
-     "value": 335.41,
+     "as_of": "2026-12-03",
+     "value": 345.33,
      "note": "Price including dividends.",
      "since": "2006-01-06",
-     "rank_pct": 94,
+     "rank_pct": 95,
      "changes": {
-      "4w": -9.96,
-      "13w": -17.54,
-      "52w": -13.21
+      "4w": -7.3,
+      "13w": -15.1,
+      "52w": -10.64
      },
      "change_kind": "pct",
-     "move4_rank_pct": 95,
+     "move4_rank_pct": 88,
      "chart": [
       [
        "2023-12-15",
@@ -5175,7 +5174,7 @@
       ],
       [
        "2026-12-04",
-       335.41
+       345.33
       ]
      ]
     },
@@ -6465,7 +6464,7 @@
     }
    ],
    "takeaway": [
-    "Gold fund (GLD) is down 17.5% over 13 weeks and 13.2% lower than a year ago. Its latest 4-week move is larger than 95% of past 4-week moves, which is unusually large.",
+    "Gold fund (GLD) is down 15.1% over 13 weeks and 10.6% lower than a year ago.",
     "Gold held by GLD is down 1.1% over 4 weeks: money flowing out."
    ]
   },
@@ -6476,18 +6475,18 @@
     {
      "name": "Oil fund (USO)",
      "unit": "USD",
-     "as_of": "2026-12-02",
-     "value": 145.46,
+     "as_of": "2026-12-03",
+     "value": 140.85,
      "note": "Price including dividends.",
      "since": "2006-04-14",
-     "rank_pct": 55,
+     "rank_pct": 54,
      "changes": {
-      "4w": -1.99,
-      "13w": 2.47,
-      "52w": 102.25
+      "4w": -5.09,
+      "13w": -0.78,
+      "52w": 95.84
      },
      "change_kind": "pct",
-     "move4_rank_pct": 17,
+     "move4_rank_pct": 44,
      "chart": [
       [
        "2023-12-15",
@@ -7111,7 +7110,7 @@
       ],
       [
        "2026-12-04",
-       145.46
+       140.85
       ]
      ]
     },
@@ -7759,7 +7758,7 @@
     }
    ],
    "takeaway": [
-    "Oil fund (USO) is up 2.5% over 13 weeks and 102.2% higher than a year ago.",
+    "Oil fund (USO) is down 0.8% over 13 weeks and 95.8% higher than a year ago.",
     "Hedge funds, WTI crude futures: net long (betting on a rise), lower than 97% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
@@ -7770,18 +7769,18 @@
     {
      "name": "S&P 500 fund (SPY)",
      "unit": "USD",
-     "as_of": "2026-12-02",
-     "value": 738.86,
+     "as_of": "2026-12-03",
+     "value": 735.48,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 98,
      "changes": {
-      "4w": 0.49,
-      "13w": -3.83,
-      "52w": 8.92
+      "4w": 0.03,
+      "13w": -4.27,
+      "52w": 8.42
      },
      "change_kind": "pct",
-     "move4_rank_pct": 8,
+     "move4_rank_pct": 0,
      "chart": [
       [
        "2023-12-15",
@@ -8405,25 +8404,25 @@
       ],
       [
        "2026-12-04",
-       738.86
+       735.48
       ]
      ]
     },
     {
      "name": "Nasdaq-100 fund (QQQ)",
      "unit": "USD",
-     "as_of": "2026-12-02",
-     "value": 666.26,
+     "as_of": "2026-12-03",
+     "value": 667.64,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 97,
      "changes": {
-      "4w": 1.55,
-      "13w": -7.23,
-      "52w": 7.02
+      "4w": 1.76,
+      "13w": -7.04,
+      "52w": 7.24
      },
      "change_kind": "pct",
-     "move4_rank_pct": 23,
+     "move4_rank_pct": 27,
      "chart": [
       [
        "2023-12-15",
@@ -8731,7 +8730,7 @@
       ],
       [
        "2025-05-30",
-       515.5
+       515.51
       ],
       [
        "2025-06-06",
@@ -9047,7 +9046,7 @@
       ],
       [
        "2026-12-04",
-       666.26
+       667.64
       ]
      ]
     },
@@ -11621,8 +11620,8 @@
     }
    ],
    "takeaway": [
-    "S&P 500 fund (SPY) is down 3.8% over 13 weeks and 8.9% higher than a year ago.",
-    "Nasdaq-100 fund (QQQ) is down 7.2% over 13 weeks and 7.0% higher than a year ago."
+    "S&P 500 fund (SPY) is down 4.3% over 13 weeks and 8.4% higher than a year ago.",
+    "Nasdaq-100 fund (QQQ) is down 7.0% over 13 weeks and 7.2% higher than a year ago."
    ]
   },
   {
@@ -11631,9 +11630,9 @@
    "explainer": "Big banks' prime-brokerage desks lend to hedge funds and see their trades. Their notes go to clients first and reach Reuters, the FT, Barron's and others days later. This strip counts those stories and shows the newest; it measures how much the press is talking about positioning, not the positions themselves.",
    "items": [],
    "loudness": {
-    "count": 2,
+    "count": 3,
     "baseline": 9.5,
-    "ratio": 0.21,
+    "ratio": 0.32,
     "label": "quieter than usual"
    },
    "weeks": [
@@ -11727,10 +11726,19 @@
     ],
     [
      "2026-12-06",
-     2
+     3
     ]
    ],
    "stories": [
+    {
+     "date": "2026-12-01",
+     "outlet": "The Dark Side Of The Boom",
+     "title": "The 28 Must-See Charts From Goldman Sachs' Trading Desk",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdEY0MWF0OWV4d0wwbWpBZkNwNkdaWFE2aW1UbDhyNzJ1V3R5MEd6NGd0REtqQ05PN3U3aVZuTGlvdlFNcml0MkJqSV95ZUQ4UnVBc05nSkwzX04xbjMyUlhKSS1Oa3NhMFY3NnZtTDZQTWRBTHgxZnVYaVJhSGllVE91MnRnQQ?oc=5",
+     "banks": "Goldman Sachs",
+     "direction": "",
+     "extreme": false
+    },
     {
      "date": "2026-11-30",
      "outlet": "BigGo Finance",
@@ -11766,15 +11774,6 @@
      "banks": "Morgan Stanley",
      "direction": "",
      "extreme": false
-    },
-    {
-     "date": "2026-11-24",
-     "outlet": "Seeking Alpha",
-     "title": "The 50 stocks that matter most to hedge funds - Goldman",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmZaUlhxVXFraVN4amttYmdXMWQzQzlGMGozS2ltcGIyYjdBNkhlbFNXSFYxQ1Z6dmlEdXlod1hELUUxM3NwNUFPbTNpazgyTkxiTDEtNWtNMlY5NmJKUkI3MGtGT19GNldEbi04YXdNVmdGYkc2bDNOUmtvQmhJU00xYTBvUGdHN1dtVGNCTlhOOHBVdXc?oc=5",
-     "banks": "Goldman Sachs",
-     "direction": "",
-     "extreme": false
     }
    ],
    "calendar": [
@@ -11808,7 +11807,7 @@
     }
    ],
    "takeaway": [
-    "2 distinct positioning stories this week: quieter than usual (a usual week has 9.5)."
+    "3 distinct positioning stories this week: quieter than usual (a usual week has 9.5)."
    ]
   },
   {

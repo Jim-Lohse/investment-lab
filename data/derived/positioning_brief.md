@@ -1,12 +1,12 @@
 # Positioning brief, 2026-12-03 (U.S. Eastern)
 
-Stories counted: 142 (of 710 rows collected; the rest failed the relevance filter). This week (from 2026-11-30): 2 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
+Stories counted: 143 (of 715 rows collected; the rest failed the relevance filter). This week (from 2026-11-30): 3 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
 
 | Search | This week | Usual week |
 |---|---|---|
 | Prime brokerage data quoted in the press | 1 | 2.0 |
 | Reuters HEDGE FLOW column | 0 | 0.0 |
-| Goldman Hedge Fund Trend Monitor and VIP basket | 0 | 0.0 |
+| Goldman Hedge Fund Trend Monitor and VIP basket | 1 | 0.0 |
 | Morgan Stanley prime brokerage (MSPB) | 0 | 0.0 |
 | Weekly prime-desk leverage notes | 2 | 6.5 |
 | JPMorgan-sourced hedge fund data | 0 | 0.0 |
@@ -15,6 +15,7 @@ Stories counted: 142 (of 710 rows collected; the rest failed the relevance filte
 
 | Date | Outlet | Headline | Bank | Direction | Record-type wording |
 |---|---|---|---|---|---|
+| 2026-12-01 | The Dark Side Of The Boom | [The 28 Must-See Charts From Goldman Sachs' Trading Desk](https://news.google.com/rss/articles/CBMihgFBVV95cUxOdEY0MWF0OWV4d0wwbWpBZkNwNkdaWFE2aW1UbDhyNzJ1V3R5MEd6NGd0REtqQ05PN3U3aVZuTGlvdlFNcml0MkJqSV95ZUQ4UnVBc05nSkwzX04xbjMyUlhKSS1Oa3NhMFY3NnZtTDZQTWRBTHgxZnVYaVJhSGllVE91MnRnQQ?oc=5) | Goldman Sachs | - | - |
 | 2026-11-30 | BigGo Finance | [After Betting on a Fed Rate Hike, Ackman Turns Dovish; Goldman Data Shows Hedge Funds Return as Net Buyers of US Stocks](https://news.google.com/rss/articles/CBMidkFVX3lxTE82bWx6akF3eWNncHAxdmlpWGpfMTVBSjNIS3RRZS1XRkh2X0FKVVZqUWhfUWZVUzhjOENzV1ZNcDhwb1BuSEtqcGVyMV9qRDdVR1FLVDh0T3l0dEhobjlvdkRLUEtjZVpENlJ2ZEFGS0c0SFM3TEE?oc=5) | Goldman Sachs | buying | - |
 | 2026-11-30 | Bloomberg.com | [Goldman Says Hedge Funds Return to Buying US Stocks After Month](https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1lsbmhvRXFrQXlSU3RLVjhRNHN3bVZGYkRPT2o1bFFXWU1qdkhXWU1Mbk9MMFhsdmJUUXlBeVJNbFlDQm52R0F0ZGM5WUU5NVBjbGU2ZTltc2w5a0ZOakotRHJaYW41ZGZQMDV1VXI0c1dpbGl1RE9KZkNiRWNyYTM3V2lOSXJQcFBWOUhZNUVpZVhIY2F2VzVqVmFHZTNXRnRsNC0wY2tjMEpoQ3FjWDA5R0U?oc=5) | Goldman Sachs | buying | - |
 
