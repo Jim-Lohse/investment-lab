@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "headlines": [
   "The 2-year yield is 4.86% and is up 49 bp over 13 weeks; the 10-year is 5.08% and is up 30 bp.",
   "The 10-year pays 0.22 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
@@ -2605,14 +2605,14 @@
      "name": "Dollar fund (UUP)",
      "unit": "USD",
      "as_of": "2026-12-04",
-     "value": 30.0,
+     "value": 30.01,
      "note": "Price including dividends.",
      "since": "2007-03-02",
      "rank_pct": 100,
      "changes": {
-      "4w": 2.99,
-      "13w": 6.84,
-      "52w": 10.5
+      "4w": 3.02,
+      "13w": 6.87,
+      "52w": 10.53
      },
      "change_kind": "pct",
      "move4_rank_pct": 87,
@@ -3239,7 +3239,7 @@
       ],
       [
        "2026-12-04",
-       30.0
+       30.01
       ]
      ]
     },
@@ -4529,7 +4529,7 @@
     }
    ],
    "takeaway": [
-    "Dollar fund (UUP) is up 6.8% over 13 weeks and 10.5% higher than a year ago."
+    "Dollar fund (UUP) is up 6.9% over 13 weeks and 10.5% higher than a year ago."
    ]
   },
   {
@@ -4540,14 +4540,14 @@
      "name": "Gold fund (GLD)",
      "unit": "USD",
      "as_of": "2026-12-04",
-     "value": 346.87,
+     "value": 346.91,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 95,
      "changes": {
-      "4w": -6.89,
-      "13w": -14.73,
-      "52w": -10.24
+      "4w": -6.87,
+      "13w": -14.72,
+      "52w": -10.23
      },
      "change_kind": "pct",
      "move4_rank_pct": 86,
@@ -5174,7 +5174,7 @@
       ],
       [
        "2026-12-04",
-       346.87
+       346.91
       ]
      ]
     },
@@ -6476,14 +6476,14 @@
      "name": "Oil fund (USO)",
      "unit": "USD",
      "as_of": "2026-12-04",
-     "value": 138.62,
+     "value": 138.58,
      "note": "Price including dividends.",
      "since": "2006-04-14",
      "rank_pct": 54,
      "changes": {
-      "4w": -6.6,
-      "13w": -2.35,
-      "52w": 92.74
+      "4w": -6.62,
+      "13w": -2.38,
+      "52w": 92.69
      },
      "change_kind": "pct",
      "move4_rank_pct": 55,
@@ -7110,7 +7110,7 @@
       ],
       [
        "2026-12-04",
-       138.62
+       138.58
       ]
      ]
     },
@@ -7884,7 +7884,7 @@
       ],
       [
        "2024-06-07",
-       518.69
+       518.7
       ],
       [
        "2024-06-14",
@@ -8148,7 +8148,7 @@
       ],
       [
        "2025-09-12",
-       648.6
+       648.59
       ],
       [
        "2025-09-19",
@@ -8630,7 +8630,7 @@
       ],
       [
        "2024-12-06",
-       521.21
+       521.2
       ],
       [
        "2024-12-13",
