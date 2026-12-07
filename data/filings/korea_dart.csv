@@ -183,3 +183,6 @@ rcept_no,stock_code,company,report,filer,received,remark,link,topics,needs_readi
 20261203000402,000660,SK hynix,임원ㆍ주요주주특정증권등소유상황보고서,김주선,20261203,,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000402,insider,,2026-12-03T09:26:05Z
 20261204000637,005930,Samsung Electronics,주식등의대량보유상황보고서(일반),삼성물산,20261204,,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637,ownership,yes,2026-12-04T16:24:37Z
 20261204000176,005930,Samsung Electronics,임원ㆍ주요주주특정증권등소유상황보고서,김태영,20261204,,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176,insider,,2026-12-04T16:24:37Z
+20261207000446,005930,Samsung Electronics,임원ㆍ주요주주특정증권등소유상황보고서,한정훈,20261207,,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446,insider,,2026-12-07T21:00:15Z
+20261207800533,005930,Samsung Electronics,조회공시요구(풍문또는보도)에대한답변(미확정),삼성전자,20261207,유,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533,,,2026-12-07T21:00:15Z
+20261207800248,005930,Samsung Electronics,조회공시요구(풍문또는보도),유가증권시장본부,20261207,유,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248,,,2026-12-07T21:00:15Z
