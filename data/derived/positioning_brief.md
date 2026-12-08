@@ -1,21 +1,22 @@
 # Positioning brief, 2026-12-07 (U.S. Eastern)
 
-Stories counted: 144 (of 724 rows collected; the rest failed the relevance filter). This week (from 2026-12-07): 0 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
+Stories counted: 147 (of 743 rows collected; the rest failed the relevance filter). This week (from 2026-12-07): 2 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
 
 | Search | This week | Usual week |
 |---|---|---|
-| Prime brokerage data quoted in the press | 0 | 2.0 |
+| Prime brokerage data quoted in the press | 1 | 2.0 |
 | Reuters HEDGE FLOW column | 0 | 0.0 |
 | Goldman Hedge Fund Trend Monitor and VIP basket | 0 | 0.0 |
 | Morgan Stanley prime brokerage (MSPB) | 0 | 0.0 |
-| Weekly prime-desk leverage notes | 0 | 6.5 |
+| Weekly prime-desk leverage notes | 2 | 6.5 |
 | JPMorgan-sourced hedge fund data | 0 | 0.0 |
 
 ## Stories this week
 
 | Date | Outlet | Headline | Bank | Direction | Record-type wording |
 |---|---|---|---|---|---|
-| - | - | No stories this week | - | - | - |
+| 2026-12-07 | 富途牛牛 | [Hedge funds sell off large-cap tech stocks amid the rebound! Morgan Stanley: No chase for higher prices](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaWttbVhXVDBHV3pvQ0JzNEpjeFFRZjJXWU1IaGYxUWtzVjB2bDQxcDg5MVQyMXo4eVZVb29kclExLS1tWkExX1ZYaG9HUUhyQ3h5X3ItNTg0bXRTMVdVVlpFUF9LX3dTWXQ3V1ppdkNzaU1XMXhSZlkxampXMlhGVWc0WjFPYnJlREhZUGF0SGNTVHlER2hRSlF3?oc=5) | Morgan Stanley | mixed | - |
+| 2026-12-07 | The Dark Side Of The Boom | [Hedge Funds Are Choosing Not to Play](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlpEX3FxM0V4dmQzNmJEUVZELUl3MERkdnJkSWt1Xy1YMHp4cHZkUkNBLVhYVXJLY0NGUGt4Nk5xS2FWUzh1OVVPMU51UzZtQWRSbDQwTmwtTENGZFFPZWlRSWpSSmZBS3gxd2xvSzN3QVpMcENUcVZDdVBfTk1mNnllRXFNQkk?oc=5) | - | - | - |
 
 ## Coming up (next 21 days)
 

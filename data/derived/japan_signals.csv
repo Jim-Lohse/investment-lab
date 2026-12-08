@@ -7556,6 +7556,9 @@ period,period_type,source,item,value_jpy_m,value_jpy_m_year_ago,yoy_pct,yoy_pct_
 2026-11,D10,press_release,BAL:Grand Total,-541506,-114891,371.32,273.70,158.19,-3423044,357.95,13.37,157.65,355.06
 2026-11,D10,press_release,E:Grand Total,3418332,2847440,20.05,20.20,158.19,21608442,16.64,3.41,157.65,15.91
 2026-11,D10,press_release,I:Grand Total,3959838,2962331,33.67,32.40,158.19,25031486,29.88,3.79,157.65,29.06
+2026-11,D20,press_release,BAL:Grand Total,-1108567,-359355,208.49,175.50,158.88,-6977327,200.05,8.44,157.84,198.65
+2026-11,D20,press_release,E:Grand Total,7326130,6291516,16.44,16.50,158.88,46110703,13.26,3.18,157.84,12.73
+2026-11,D20,press_release,I:Grand Total,8434697,6650871,26.82,26.10,158.88,53088030,23.35,3.47,157.84,22.78
 1979-01,MONTH,timeseries:world_total,E:Exp-Total,1192541,,,,,,,,,
 1979-01,MONTH,timeseries:world_total,I:Imp-Total,1476341,,,,,,,,,
 1979-02,MONTH,timeseries:world_total,E:Exp-Total,1547064,,,,,,,,,

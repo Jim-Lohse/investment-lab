@@ -1,6 +1,6 @@
 # Demand-signal snapshot: Taiwan monthly revenue + Korea exports + Japan + U.S. trade
 
-_Generated 2026-12-07 by `signals/compute_signals.py`._
+_Generated 2026-12-08 by `signals/compute_signals.py`._
 _Derived data; the underlying records in `data/` are the source of truth._
 
 ## Taiwan monthly revenue — 2026-10
@@ -58,9 +58,6 @@ _YoY in yen is what MOF publishes. YoY in USD restates the same series at the re
 
 | Period | Window | Source | Item | JPY m | YoY % (yen) | YoY % (USD) | FX pt | YoY % (MOF) |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 2026-10 | D20 | press_release | BAL:Grand Total | -810433 | 163.44 | 150.85 | 12.59 | 274.10 |
-| 2026-10 | D20 | press_release | E:Grand Total | 7314664 | 26.44 | 20.39 | 6.05 | 23.50 |
-| 2026-10 | D20 | press_release | I:Grand Total | 8125097 | 33.36 | 26.98 | 6.38 | 32.40 |
 | 2026-10 | MONTH | press_release | BAL:Grand Total | -480722 | 112.64 | 103.94 | 8.70 | 59.20 |
 | 2026-10 | MONTH | press_release | E:(IC) | 708150 | 50.24 | 44.09 | 6.15 | 50.20 |
 | 2026-10 | MONTH | press_release | E:ELECTRICAL MEASURING | 236451 | 31.30 | 25.92 | 5.38 | 31.30 |
@@ -78,6 +75,9 @@ _YoY in yen is what MOF publishes. YoY in USD restates the same series at the re
 | 2026-11 | D10 | press_release | BAL:Grand Total | -541506 | 371.32 | 357.95 | 13.37 | 273.70 |
 | 2026-11 | D10 | press_release | E:Grand Total | 3418332 | 20.05 | 16.64 | 3.41 | 20.20 |
 | 2026-11 | D10 | press_release | I:Grand Total | 3959838 | 33.67 | 29.88 | 3.79 | 32.40 |
+| 2026-11 | D20 | press_release | BAL:Grand Total | -1108567 | 208.49 | 200.05 | 8.44 | 175.50 |
+| 2026-11 | D20 | press_release | E:Grand Total | 7326130 | 16.44 | 13.26 | 3.18 | 16.50 |
+| 2026-11 | D20 | press_release | I:Grand Total | 8434697 | 26.82 | 23.35 | 3.47 | 26.10 |
 | 2026-10 | MONTH | timeseries:world_exports_by_commodity | E:半導体等製造装置 | 544155 | 49.68 | 43.55 | 6.13 |  |
 | 2026-10 | MONTH | timeseries:world_exports_by_commodity | E:半導体等電子部品 | 929565 | 49.68 | 43.55 | 6.13 |  |
 | 2026-10 | MONTH | timeseries:world_exports_by_commodity | E:科学光学機器 | 268287 | 20.98 | 16.03 | 4.95 |  |
@@ -104,7 +104,7 @@ _YoY in yen is what MOF publishes. YoY in USD restates the same series at the re
 | 2026-10 | MONTH | estat_hs:PROV9 | I:HS9001 | 34295 |  |  |  |  |
 | 2026-10 | MONTH | estat_hs:PROV9 | I:HS9013 | 14495 |  |  |  |  |
 
-_Reference rate, newest window stored: 158.19 yen per USD (2026-11)._
+_Reference rate, newest window stored: 158.88 yen per USD (2026-11)._
 
 ## U.S. trade by HTS code (Census) — demand side
 
