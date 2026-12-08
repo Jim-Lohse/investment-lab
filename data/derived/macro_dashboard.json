@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-08",
  "headlines": [
-  "The 2-year yield is 4.79% and is up 16 bp over 13 weeks; the 10-year is 5.01% and is up 5 bp.",
-  "The 10-year pays 0.22 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
+  "The 2-year yield is 4.83% and is up 20 bp over 13 weeks; the 10-year is 5.01% and is up 5 bp.",
+  "The 10-year pays 0.18 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
   "Hedge funds, WTI crude futures: net long (betting on a rise), lower than 96% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
   "Compared with the same period last year: Taiwan 45% higher; Korea 100% higher; Japan 16% higher (13% in U.S. dollars)."
  ],
@@ -14,18 +14,18 @@
     {
      "name": "2-year Treasury yield",
      "unit": "%",
-     "as_of": "2026-12-07",
-     "value": 4.79,
+     "as_of": "2026-12-08",
+     "value": 4.83,
      "note": "",
      "since": "1990-01-05",
      "rank_pct": 72,
      "changes": {
-      "4w": -0.09,
-      "13w": 0.16,
-      "52w": 1.27
+      "4w": -0.05,
+      "13w": 0.2,
+      "52w": 1.31
      },
      "change_kind": "abs",
-     "move4_rank_pct": 36,
+     "move4_rank_pct": 22,
      "chart": [
       [
        "2023-12-22",
@@ -649,14 +649,14 @@
       ],
       [
        "2026-12-11",
-       4.79
+       4.83
       ]
      ]
     },
     {
      "name": "10-year Treasury yield",
      "unit": "%",
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "value": 5.01,
      "note": "",
      "since": "1990-01-05",
@@ -1298,18 +1298,18 @@
     {
      "name": "Gap: 10-year minus 2-year",
      "unit": "percentage points",
-     "as_of": "2026-12-07",
-     "value": 0.22,
+     "as_of": "2026-12-08",
+     "value": 0.18,
      "note": "",
      "since": "1990-01-05",
-     "rank_pct": 23,
+     "rank_pct": 20,
      "changes": {
-      "4w": -0.05,
-      "13w": -0.11,
-      "52w": -0.45
+      "4w": -0.09,
+      "13w": -0.15,
+      "52w": -0.49
      },
      "change_kind": "abs",
-     "move4_rank_pct": 32,
+     "move4_rank_pct": 52,
      "chart": [
       [
        "2023-12-22",
@@ -1933,7 +1933,7 @@
       ],
       [
        "2026-12-11",
-       0.22
+       0.18
       ]
      ],
      "inverted": false,
@@ -1945,7 +1945,7 @@
     {
      "name": "Gap: 10-year minus 3-month",
      "unit": "percentage points",
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "value": 0.64,
      "note": "",
      "since": "1990-01-05",
@@ -2592,9 +2592,9 @@
    ],
    "explainer": "The 2-year yield tracks where the bond market expects the Federal Reserve's rate to be over the next two years. The 10-year reflects long-run growth and inflation expectations. When the gap between them turns negative (an inverted curve), the market expects rate cuts, usually because it expects a slowdown. Inversions have come before most U.S. recessions of the past 50 years, with lead times from months to about two years, and some false alarms.",
    "takeaway": [
-    "The 2-year yield is 4.79% and is up 16 bp over 13 weeks; the 10-year is 5.01% and is up 5 bp.",
-    "The 10-year pays 0.22 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
-    "The shape of the curve barely changed over 13 weeks."
+    "The 2-year yield is 4.83% and is up 20 bp over 13 weeks; the 10-year is 5.01% and is up 5 bp.",
+    "The 10-year pays 0.18 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
+    "The gap narrowed by 15 bp over 13 weeks (a flattening curve): short-term rates rose faster than long-term ones, which usually means markets expect the Federal Reserve to keep rates high."
    ]
   },
   {
@@ -4540,17 +4540,17 @@
      "name": "Gold fund (GLD)",
      "unit": "USD",
      "as_of": "2026-12-08",
-     "value": 345.26,
+     "value": 344.61,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 94,
      "changes": {
-      "4w": -2.87,
-      "13w": -13.42,
-      "52w": -12.69
+      "4w": -3.05,
+      "13w": -13.58,
+      "52w": -12.85
      },
      "change_kind": "pct",
-     "move4_rank_pct": 49,
+     "move4_rank_pct": 51,
      "chart": [
       [
        "2023-12-22",
@@ -5174,7 +5174,7 @@
       ],
       [
        "2026-12-11",
-       345.26
+       344.61
       ]
      ]
     },
@@ -6464,7 +6464,7 @@
     }
    ],
    "takeaway": [
-    "Gold fund (GLD) is down 13.4% over 13 weeks and 12.7% lower than a year ago.",
+    "Gold fund (GLD) is down 13.6% over 13 weeks and 12.8% lower than a year ago.",
     "Gold held by GLD is down 1.0% over 4 weeks: money flowing out."
    ]
   },
@@ -6476,14 +6476,14 @@
      "name": "Oil fund (USO)",
      "unit": "USD",
      "as_of": "2026-12-08",
-     "value": 137.11,
+     "value": 137.17,
      "note": "Price including dividends.",
      "since": "2006-04-14",
      "rank_pct": 54,
      "changes": {
-      "4w": -5.82,
-      "13w": -11.48,
-      "52w": 99.26
+      "4w": -5.78,
+      "13w": -11.45,
+      "52w": 99.35
      },
      "change_kind": "pct",
      "move4_rank_pct": 50,
@@ -7110,7 +7110,7 @@
       ],
       [
        "2026-12-11",
-       137.11
+       137.17
       ]
      ]
     },
@@ -7758,7 +7758,7 @@
     }
    ],
    "takeaway": [
-    "Oil fund (USO) is down 11.5% over 13 weeks and 99.3% higher than a year ago.",
+    "Oil fund (USO) is down 11.4% over 13 weeks and 99.3% higher than a year ago.",
     "Hedge funds, WTI crude futures: net long (betting on a rise), lower than 96% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
@@ -7770,14 +7770,14 @@
      "name": "S&P 500 fund (SPY)",
      "unit": "USD",
      "as_of": "2026-12-08",
-     "value": 724.16,
+     "value": 724.36,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 97,
      "changes": {
-      "4w": -4.0,
-      "13w": -5.02,
-      "52w": 7.37
+      "4w": -3.98,
+      "13w": -4.99,
+      "52w": 7.4
      },
      "change_kind": "pct",
      "move4_rank_pct": 70,
@@ -8404,7 +8404,7 @@
       ],
       [
        "2026-12-11",
-       724.16
+       724.36
       ]
      ]
     },
@@ -8412,17 +8412,17 @@
      "name": "Nasdaq-100 fund (QQQ)",
      "unit": "USD",
      "as_of": "2026-12-08",
-     "value": 649.08,
+     "value": 649.73,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 97,
      "changes": {
-      "4w": -4.53,
-      "13w": -9.11,
-      "52w": 6.28
+      "4w": -4.44,
+      "13w": -9.02,
+      "52w": 6.38
      },
      "change_kind": "pct",
-     "move4_rank_pct": 62,
+     "move4_rank_pct": 60,
      "chart": [
       [
        "2023-12-22",
@@ -9046,7 +9046,7 @@
       ],
       [
        "2026-12-11",
-       649.08
+       649.73
       ]
      ]
     },
@@ -11621,7 +11621,7 @@
    ],
    "takeaway": [
     "S&P 500 fund (SPY) is down 5.0% over 13 weeks and 7.4% higher than a year ago.",
-    "Nasdaq-100 fund (QQQ) is down 9.1% over 13 weeks and 6.3% higher than a year ago."
+    "Nasdaq-100 fund (QQQ) is down 9.0% over 13 weeks and 6.4% higher than a year ago."
    ]
   },
   {
@@ -11630,9 +11630,9 @@
    "explainer": "Big banks' prime-brokerage desks lend to hedge funds and see their trades. Their notes go to clients first and reach Reuters, the FT, Barron's and others days later. This strip counts those stories and shows the newest; it measures how much the press is talking about positioning, not the positions themselves.",
    "items": [],
    "loudness": {
-    "count": 2,
+    "count": 3,
     "baseline": 9.5,
-    "ratio": 0.21,
+    "ratio": 0.32,
     "label": "quieter than usual"
    },
    "weeks": [
@@ -11730,7 +11730,7 @@
     ],
     [
      "2026-12-13",
-     2
+     3
     ]
    ],
    "stories": [
@@ -11811,7 +11811,7 @@
     }
    ],
    "takeaway": [
-    "2 distinct positioning stories this week: quieter than usual (a usual week has 9.5)."
+    "3 distinct positioning stories this week: quieter than usual (a usual week has 9.5)."
    ]
   },
   {
