@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "headlines": [
   "The 2-year yield is 4.78% and is up 15 bp over 13 weeks; the 10-year is 4.92% and is little changed.",
   "The 10-year pays 0.14 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
@@ -5181,18 +5181,18 @@
     {
      "name": "Gold held by GLD",
      "unit": "tonnes",
-     "as_of": "2026-12-08",
-     "value": 1033.01,
+     "as_of": "2026-12-09",
+     "value": 1034.43,
      "note": "Money into or out of GLD, measured in gold held. Tested: money moving in or out tends to keep moving the same way for weeks.",
      "since": "2004-11-19",
      "rank_pct": 70,
      "changes": {
-      "4w": -1.09,
-      "13w": -1.38,
-      "52w": -1.91
+      "4w": -0.96,
+      "13w": -1.24,
+      "52w": -1.77
      },
      "change_kind": "pct",
-     "move4_rank_pct": 32,
+     "move4_rank_pct": 27,
      "chart": [
       [
        "2023-12-22",
@@ -5816,7 +5816,7 @@
       ],
       [
        "2026-12-11",
-       1033.01
+       1034.43
       ]
      ]
     },
@@ -6465,7 +6465,7 @@
    ],
    "takeaway": [
     "Gold fund (GLD) is down 11.6% over 13 weeks and 10.8% lower than a year ago.",
-    "Gold held by GLD is down 1.1% over 4 weeks: money flowing out."
+    "Gold held by GLD is down 1.0% over 4 weeks: money flowing out."
    ]
   },
   {
@@ -7804,7 +7804,7 @@
       ],
       [
        "2024-01-26",
-       471.96
+       471.97
       ],
       [
        "2024-02-02",
@@ -7880,7 +7880,7 @@
       ],
       [
        "2024-06-07",
-       518.7
+       518.69
       ],
       [
        "2024-06-14",
@@ -8104,7 +8104,7 @@
       ],
       [
        "2025-07-04",
-       616.96
+       616.95
       ],
       [
        "2025-07-11",
@@ -8144,7 +8144,7 @@
       ],
       [
        "2025-09-12",
-       648.59
+       648.6
       ],
       [
        "2025-09-19",
@@ -11630,9 +11630,9 @@
    "explainer": "Big banks' prime-brokerage desks lend to hedge funds and see their trades. Their notes go to clients first and reach Reuters, the FT, Barron's and others days later. This strip counts those stories and shows the newest; it measures how much the press is talking about positioning, not the positions themselves.",
    "items": [],
    "loudness": {
-    "count": 3,
+    "count": 4,
     "baseline": 9.5,
-    "ratio": 0.32,
+    "ratio": 0.42,
     "label": "quieter than usual"
    },
    "weeks": [
@@ -11730,7 +11730,7 @@
     ],
     [
      "2026-12-13",
-     3
+     4
     ]
    ],
    "stories": [
@@ -11782,13 +11782,6 @@
    ],
    "calendar": [
     {
-     "start": "2026-12-09",
-     "end": "2026-12-09",
-     "kind": "short_interest",
-     "label": "Estimated: FINRA short interest published (shares sold short as of 2026-11-30)",
-     "basis": "estimate, 7 business days after settlement; FINRA's calendar governs"
-    },
-    {
      "start": "2026-12-18",
      "end": "2026-12-18",
      "kind": "expiry",
@@ -11811,7 +11804,7 @@
     }
    ],
    "takeaway": [
-    "3 distinct positioning stories this week: quieter than usual (a usual week has 9.5)."
+    "4 distinct positioning stories this week: quieter than usual (a usual week has 9.5)."
    ]
   },
   {
