@@ -193,3 +193,4 @@ rcept_no,stock_code,company,report,filer,received,remark,link,topics,needs_readi
 20261209800598,005930,Samsung Electronics,최대주주등소유주식변동신고서,삼성전자,20261209,유,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800598,ownership,yes,2026-12-09T22:45:09Z
 20261209000475,000660,SK hynix,[기재정정]임원ㆍ주요주주특정증권등소유상황보고서,이상락,20261209,,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000475,insider,,2026-12-09T22:45:09Z
 20261209000448,000660,SK hynix,임원ㆍ주요주주특정증권등소유상황보고서,이상락,20261209,정,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000448,insider,,2026-12-09T22:45:09Z
+20261210000762,000660,SK hynix,주요사항보고서(자기주식처분결정),SK하이닉스,20261210,,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000762,buyback,,2026-12-11T00:40:33Z
