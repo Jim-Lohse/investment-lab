@@ -23,3 +23,5 @@ yyyymm,period_label,period_type,metric,value_usd_m,yoy_pct,retrieved_at
 2026-11,Nov.1~Nov.20,D20,Import,50288,39.40,2026-11-23
 2026-11,Nov.1~Nov.30,FULL,Export,121639,100.20,2026-12-01
 2026-11,Nov.1~Nov.30,FULL,Import,73029,42.40,2026-12-01
+2026-12,Dec.1~Dec.10,D10,Export,37668,83.40,2026-12-11
+2026-12,Dec.1~Dec.10,D10,Import,26539,28.70,2026-12-11

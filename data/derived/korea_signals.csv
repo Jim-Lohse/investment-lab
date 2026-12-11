@@ -23,6 +23,8 @@ period,period_type,item,value_usd_k,value_usd_k_year_ago,yoy_pct
 2026-11,D20,imp:TOTAL (tradedata),50288000,,39.40
 2026-11,FULL,exp:TOTAL (tradedata),121639000,,100.20
 2026-11,FULL,imp:TOTAL (tradedata),73029000,,42.40
+2026-12,D10,exp:TOTAL (tradedata),37668000,,83.40
+2026-12,D10,imp:TOTAL (tradedata),26539000,,28.70
 2020-09,D10,exp:TOTAL,14918733,,
 2020-09,D10,exp:가전제품,248594,,
 2020-09,D10,exp:대만,473209,,
