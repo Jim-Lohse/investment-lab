@@ -1,6 +1,6 @@
 # Demand-signal snapshot: Taiwan monthly revenue + Korea exports + Japan + U.S. trade
 
-_Generated 2026-12-11 by `signals/compute_signals.py`._
+_Generated 2026-12-12 by `signals/compute_signals.py`._
 _Derived data; the underlying records in `data/` are the source of truth._
 
 ## Taiwan monthly revenue — 2026-11
@@ -14,7 +14,7 @@ _Derived data; the underlying records in `data/` are the source of truth._
 | network_interconnect | 3 | 93.07 | 68.88 | 100.0 |
 | photonics_epi | 2 | 122.78 | 133.24 | 100.0 |
 | photonics_cpo | 8 | 59.32 | 58.39 | 100.0 |
-| all_listed | 1964 | 50.85 | 16.13 | 70.9 |
+| all_listed | 1966 | 50.25 | 16.10 | 70.9 |
 
 _2026-10 ai_compute agg YoY: 55.69%_
 

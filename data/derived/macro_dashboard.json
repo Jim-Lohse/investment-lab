@@ -1,10 +1,11 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "headlines": [
-  "The 2-year yield is 4.78% and is up 15 bp over 13 weeks; the 10-year is 4.93% and is little changed.",
-  "The 10-year pays 0.15 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
-  "Hedge funds, WTI crude futures: net long (betting on a rise), lower than 96% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
-  "Compared with the same period last year: Taiwan 51% higher; Korea 62% higher; Japan 16% higher (13% in U.S. dollars)."
+  "The 2-year yield is 4.74% and is up 11 bp over 13 weeks; the 10-year is 4.88% and is down 8 bp.",
+  "The 10-year pays 0.14 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
+  "Institutions, dollar-index futures: net long (betting on a rise), higher than 93% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
+  "Hedge funds, WTI crude futures: net short (betting on a fall), lower than 99% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
+  "Compared with the same period last year: Taiwan 50% higher; Korea 62% higher; Japan 16% higher (13% in U.S. dollars)."
  ],
  "panels": [
   {
@@ -14,18 +15,18 @@
     {
      "name": "2-year Treasury yield",
      "unit": "%",
-     "as_of": "2026-12-10",
-     "value": 4.78,
+     "as_of": "2026-12-11",
+     "value": 4.74,
      "note": "",
      "since": "1990-01-05",
      "rank_pct": 71,
      "changes": {
-      "4w": -0.1,
-      "13w": 0.15,
-      "52w": 1.26
+      "4w": -0.14,
+      "13w": 0.11,
+      "52w": 1.22
      },
      "change_kind": "abs",
-     "move4_rank_pct": 39,
+     "move4_rank_pct": 50,
      "chart": [
       [
        "2023-12-22",
@@ -649,25 +650,25 @@
       ],
       [
        "2026-12-11",
-       4.78
+       4.74
       ]
      ]
     },
     {
      "name": "10-year Treasury yield",
      "unit": "%",
-     "as_of": "2026-12-10",
-     "value": 4.93,
+     "as_of": "2026-12-11",
+     "value": 4.88,
      "note": "",
      "since": "1990-01-05",
      "rank_pct": 66,
      "changes": {
-      "4w": -0.22,
-      "13w": -0.03,
-      "52w": 0.74
+      "4w": -0.27,
+      "13w": -0.08,
+      "52w": 0.69
      },
      "change_kind": "abs",
-     "move4_rank_pct": 66,
+     "move4_rank_pct": 74,
      "chart": [
       [
        "2023-12-22",
@@ -1291,25 +1292,25 @@
       ],
       [
        "2026-12-11",
-       4.93
+       4.88
       ]
      ]
     },
     {
      "name": "Gap: 10-year minus 2-year",
      "unit": "percentage points",
-     "as_of": "2026-12-10",
-     "value": 0.15,
+     "as_of": "2026-12-11",
+     "value": 0.14,
      "note": "",
      "since": "1990-01-05",
-     "rank_pct": 18,
+     "rank_pct": 17,
      "changes": {
-      "4w": -0.12,
-      "13w": -0.18,
-      "52w": -0.52
+      "4w": -0.13,
+      "13w": -0.19,
+      "52w": -0.53
      },
      "change_kind": "abs",
-     "move4_rank_pct": 64,
+     "move4_rank_pct": 66,
      "chart": [
       [
        "2023-12-22",
@@ -1933,7 +1934,7 @@
       ],
       [
        "2026-12-11",
-       0.15
+       0.14
       ]
      ],
      "inverted": false,
@@ -1945,18 +1946,18 @@
     {
      "name": "Gap: 10-year minus 3-month",
      "unit": "percentage points",
-     "as_of": "2026-12-10",
-     "value": 0.57,
+     "as_of": "2026-12-11",
+     "value": 0.51,
      "note": "",
      "since": "1990-01-05",
-     "rank_pct": 27,
+     "rank_pct": 24,
      "changes": {
-      "4w": -0.26,
-      "13w": -0.32,
-      "52w": 0.01
+      "4w": -0.32,
+      "13w": -0.38,
+      "52w": -0.05
      },
      "change_kind": "abs",
-     "move4_rank_pct": 71,
+     "move4_rank_pct": 81,
      "chart": [
       [
        "2023-12-22",
@@ -2580,7 +2581,7 @@
       ],
       [
        "2026-12-11",
-       0.57
+       0.51
       ]
      ],
      "inverted": false,
@@ -2592,9 +2593,9 @@
    ],
    "explainer": "The 2-year yield tracks where the bond market expects the Federal Reserve's rate to be over the next two years. The 10-year reflects long-run growth and inflation expectations. When the gap between them turns negative (an inverted curve), the market expects rate cuts, usually because it expects a slowdown. Inversions have come before most U.S. recessions of the past 50 years, with lead times from months to about two years, and some false alarms.",
    "takeaway": [
-    "The 2-year yield is 4.78% and is up 15 bp over 13 weeks; the 10-year is 4.93% and is little changed.",
-    "The 10-year pays 0.15 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
-    "The gap narrowed by 18 bp over 13 weeks (a flattening curve): short-term rates rose faster than long-term ones, which usually means markets expect the Federal Reserve to keep rates high."
+    "The 2-year yield is 4.74% and is up 11 bp over 13 weeks; the 10-year is 4.88% and is down 8 bp.",
+    "The 10-year pays 0.14 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
+    "The gap narrowed by 19 bp over 13 weeks (a flattening curve): short-term rates rose faster than long-term ones, which usually means markets expect the Federal Reserve to keep rates high."
    ]
   },
   {
@@ -2604,18 +2605,18 @@
     {
      "name": "Dollar fund (UUP)",
      "unit": "USD",
-     "as_of": "2026-12-10",
-     "value": 30.27,
+     "as_of": "2026-12-11",
+     "value": 30.17,
      "note": "Price including dividends.",
      "since": "2007-03-02",
      "rank_pct": 100,
      "changes": {
-      "4w": 2.61,
-      "13w": 7.84,
-      "52w": 11.99
+      "4w": 2.27,
+      "13w": 7.48,
+      "52w": 11.62
      },
      "change_kind": "pct",
-     "move4_rank_pct": 82,
+     "move4_rank_pct": 77,
      "chart": [
       [
        "2023-12-22",
@@ -3239,30 +3240,26 @@
       ],
       [
        "2026-12-11",
-       30.27
+       30.17
       ]
      ]
     },
     {
      "name": "Hedge funds, dollar-index futures",
      "unit": "contracts",
-     "as_of": "2026-12-01",
-     "value": -1546.0,
+     "as_of": "2026-12-08",
+     "value": -3780.0,
      "note": "Contracts betting on a rise minus contracts betting on a fall, as of Tuesday. Situational awareness only: tested, it does not lead prices.",
      "since": "2006-06-16",
-     "rank_pct": 50,
+     "rank_pct": 44,
      "changes": {
-      "4w": -4857.0,
-      "13w": -8679.0,
-      "52w": 21722.0
+      "4w": -6630.0,
+      "13w": -9966.0,
+      "52w": 17480.0
      },
      "change_kind": "abs",
-     "move4_rank_pct": 46,
+     "move4_rank_pct": 59,
      "chart": [
-      [
-       "2023-12-15",
-       16498.0
-      ],
       [
        "2023-12-22",
        54.0
@@ -3882,29 +3879,29 @@
       [
        "2026-12-04",
        -1546.0
+      ],
+      [
+       "2026-12-11",
+       -3780.0
       ]
      ]
     },
     {
      "name": "Institutions, dollar-index futures",
      "unit": "contracts",
-     "as_of": "2026-12-01",
-     "value": 19554.0,
+     "as_of": "2026-12-08",
+     "value": 21735.0,
      "note": "Contracts betting on a rise minus contracts betting on a fall, as of Tuesday. Situational awareness only: tested, it does not lead prices.",
      "since": "2006-06-16",
-     "rank_pct": 89,
+     "rank_pct": 93,
      "changes": {
-      "4w": 2734.0,
-      "13w": 3313.0,
-      "52w": 13001.0
+      "4w": 5291.0,
+      "13w": 5391.0,
+      "52w": 17204.0
      },
      "change_kind": "abs",
-     "move4_rank_pct": 61,
+     "move4_rank_pct": 84,
      "chart": [
-      [
-       "2023-12-15",
-       8409.0
-      ],
       [
        "2023-12-22",
        6514.0
@@ -4524,12 +4521,17 @@
       [
        "2026-12-04",
        19554.0
+      ],
+      [
+       "2026-12-11",
+       21735.0
       ]
      ]
     }
    ],
    "takeaway": [
-    "Dollar fund (UUP) is up 7.8% over 13 weeks and 12.0% higher than a year ago."
+    "Dollar fund (UUP) is up 7.5% over 13 weeks and 11.6% higher than a year ago.",
+    "Institutions, dollar-index futures: net long (betting on a rise), higher than 93% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
   {
@@ -4539,18 +4541,18 @@
     {
      "name": "Gold fund (GLD)",
      "unit": "USD",
-     "as_of": "2026-12-10",
-     "value": 338.14,
+     "as_of": "2026-12-11",
+     "value": 340.79,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 94,
      "changes": {
-      "4w": -4.87,
-      "13w": -15.2,
-      "52w": -14.49
+      "4w": -4.12,
+      "13w": -14.54,
+      "52w": -13.82
      },
      "change_kind": "pct",
-     "move4_rank_pct": 70,
+     "move4_rank_pct": 63,
      "chart": [
       [
        "2023-12-22",
@@ -5174,7 +5176,7 @@
       ],
       [
        "2026-12-11",
-       338.14
+       340.79
       ]
      ]
     },
@@ -5823,23 +5825,19 @@
     {
      "name": "Hedge funds, gold futures",
      "unit": "contracts",
-     "as_of": "2026-12-01",
-     "value": 92294.0,
+     "as_of": "2026-12-08",
+     "value": 98851.0,
      "note": "Contracts betting on a rise minus contracts betting on a fall, as of Tuesday. Situational awareness only: tested, it does not lead prices.",
      "since": "2006-06-16",
-     "rank_pct": 43,
+     "rank_pct": 46,
      "changes": {
-      "4w": -11320.0,
-      "13w": -44477.0,
-      "52w": -28030.0
+      "4w": -13490.0,
+      "13w": -36121.0,
+      "52w": -24697.0
      },
      "change_kind": "abs",
-     "move4_rank_pct": 26,
+     "move4_rank_pct": 31,
      "chart": [
-      [
-       "2023-12-15",
-       95528.0
-      ],
       [
        "2023-12-22",
        108276.0
@@ -6459,12 +6457,16 @@
       [
        "2026-12-04",
        92294.0
+      ],
+      [
+       "2026-12-11",
+       98851.0
       ]
      ]
     }
    ],
    "takeaway": [
-    "Gold fund (GLD) is down 15.2% over 13 weeks and 14.5% lower than a year ago.",
+    "Gold fund (GLD) is down 14.5% over 13 weeks and 13.8% lower than a year ago.",
     "Gold held by GLD is down 1.0% over 4 weeks: money flowing out."
    ]
   },
@@ -6475,18 +6477,18 @@
     {
      "name": "Oil fund (USO)",
      "unit": "USD",
-     "as_of": "2026-12-10",
-     "value": 136.33,
+     "as_of": "2026-12-11",
+     "value": 128.87,
      "note": "Price including dividends.",
      "since": "2006-04-14",
-     "rank_pct": 54,
+     "rank_pct": 53,
      "changes": {
-      "4w": -6.35,
-      "13w": -11.99,
-      "52w": 98.13
+      "4w": -11.48,
+      "13w": -16.8,
+      "52w": 87.28
      },
      "change_kind": "pct",
-     "move4_rank_pct": 53,
+     "move4_rank_pct": 79,
      "chart": [
       [
        "2023-12-22",
@@ -7110,30 +7112,26 @@
       ],
       [
        "2026-12-11",
-       136.33
+       128.87
       ]
      ]
     },
     {
      "name": "Hedge funds, WTI crude futures",
      "unit": "contracts",
-     "as_of": "2026-12-01",
-     "value": 11962.0,
+     "as_of": "2026-12-08",
+     "value": -5920.0,
      "note": "Contracts betting on a rise minus contracts betting on a fall, as of Tuesday. Situational awareness only: tested, it does not lead prices.",
      "since": "2006-06-16",
-     "rank_pct": 4,
+     "rank_pct": 1,
      "changes": {
-      "4w": -9766.0,
-      "13w": -82319.0,
-      "52w": 46730.0
+      "4w": -31634.0,
+      "13w": -117651.0,
+      "52w": -12798.0
      },
      "change_kind": "abs",
-     "move4_rank_pct": 19,
+     "move4_rank_pct": 52,
      "chart": [
-      [
-       "2023-12-15",
-       45912.0
-      ],
       [
        "2023-12-22",
        87328.0
@@ -7753,13 +7751,17 @@
       [
        "2026-12-04",
        11962.0
+      ],
+      [
+       "2026-12-11",
+       -5920.0
       ]
      ]
     }
    ],
    "takeaway": [
-    "Oil fund (USO) is down 12.0% over 13 weeks and 98.1% higher than a year ago.",
-    "Hedge funds, WTI crude futures: net long (betting on a rise), lower than 96% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
+    "Oil fund (USO) is down 16.8% over 13 weeks and 87.3% higher than a year ago.",
+    "Hedge funds, WTI crude futures: net short (betting on a fall), lower than 99% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
   {
@@ -7769,15 +7771,15 @@
     {
      "name": "S&P 500 fund (SPY)",
      "unit": "USD",
-     "as_of": "2026-12-10",
-     "value": 703.5,
+     "as_of": "2026-12-11",
+     "value": 705.29,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 97,
      "changes": {
-      "4w": -6.74,
-      "13w": -7.73,
-      "52w": 4.3
+      "4w": -6.51,
+      "13w": -7.49,
+      "52w": 4.57
      },
      "change_kind": "pct",
      "move4_rank_pct": 89,
@@ -8020,7 +8022,7 @@
       ],
       [
        "2025-02-07",
-       589.19
+       589.2
       ],
       [
        "2025-02-14",
@@ -8404,25 +8406,25 @@
       ],
       [
        "2026-12-11",
-       703.5
+       705.29
       ]
      ]
     },
     {
      "name": "Nasdaq-100 fund (QQQ)",
      "unit": "USD",
-     "as_of": "2026-12-10",
-     "value": 632.6,
+     "as_of": "2026-12-11",
+     "value": 640.57,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 97,
      "changes": {
-      "4w": -6.96,
-      "13w": -11.42,
-      "52w": 3.58
+      "4w": -5.78,
+      "13w": -10.3,
+      "52w": 4.88
      },
      "change_kind": "pct",
-     "move4_rank_pct": 82,
+     "move4_rank_pct": 75,
      "chart": [
       [
        "2023-12-22",
@@ -9046,30 +9048,26 @@
       ],
       [
        "2026-12-11",
-       632.6
+       640.57
       ]
      ]
     },
     {
      "name": "Institutions, S&P 500 futures",
      "unit": "contracts",
-     "as_of": "2026-12-01",
-     "value": 931356.0,
+     "as_of": "2026-12-08",
+     "value": 929881.0,
      "note": "Contracts betting on a rise minus contracts betting on a fall, as of Tuesday. Situational awareness only: tested, it does not lead prices.",
      "since": "2006-06-16",
      "rank_pct": 85,
      "changes": {
-      "4w": 2772.0,
-      "13w": -2824.0,
-      "52w": -9141.0
+      "4w": 15751.0,
+      "13w": 17520.0,
+      "52w": -30644.0
      },
      "change_kind": "abs",
-     "move4_rank_pct": 3,
+     "move4_rank_pct": 13,
      "chart": [
-      [
-       "2023-12-15",
-       824914.0
-      ],
       [
        "2023-12-22",
        882370.0
@@ -9689,29 +9687,29 @@
       [
        "2026-12-04",
        931356.0
+      ],
+      [
+       "2026-12-11",
+       929881.0
       ]
      ]
     },
     {
      "name": "Hedge funds, S&P 500 futures",
      "unit": "contracts",
-     "as_of": "2026-12-01",
-     "value": -248360.0,
+     "as_of": "2026-12-08",
+     "value": -228878.0,
      "note": "Contracts betting on a rise minus contracts betting on a fall, as of Tuesday. Situational awareness only: tested, it does not lead prices.",
      "since": "2006-06-16",
-     "rank_pct": 64,
+     "rank_pct": 69,
      "changes": {
-      "4w": 123958.0,
-      "13w": 69204.0,
-      "52w": 194864.0
+      "4w": 74182.0,
+      "13w": 112226.0,
+      "52w": 221124.0
      },
      "change_kind": "abs",
-     "move4_rank_pct": 78,
+     "move4_rank_pct": 57,
      "chart": [
-      [
-       "2023-12-15",
-       -366291.0
-      ],
       [
        "2023-12-22",
        -307532.0
@@ -10331,29 +10329,29 @@
       [
        "2026-12-04",
        -248360.0
+      ],
+      [
+       "2026-12-11",
+       -228878.0
       ]
      ]
     },
     {
      "name": "Institutions, Nasdaq-100 futures",
      "unit": "contracts",
-     "as_of": "2026-12-01",
-     "value": 82414.0,
+     "as_of": "2026-12-08",
+     "value": 81644.0,
      "note": "Contracts betting on a rise minus contracts betting on a fall, as of Tuesday. Situational awareness only: tested, it does not lead prices.",
      "since": "2006-06-16",
-     "rank_pct": 77,
+     "rank_pct": 76,
      "changes": {
-      "4w": 9277.0,
-      "13w": 10537.0,
-      "52w": 5494.0
+      "4w": 8859.0,
+      "13w": 6118.0,
+      "52w": 1427.0
      },
      "change_kind": "abs",
-     "move4_rank_pct": 43,
+     "move4_rank_pct": 41,
      "chart": [
-      [
-       "2023-12-15",
-       81121.0
-      ],
       [
        "2023-12-22",
        89122.0
@@ -10973,29 +10971,29 @@
       [
        "2026-12-04",
        82414.0
+      ],
+      [
+       "2026-12-11",
+       81644.0
       ]
      ]
     },
     {
      "name": "Hedge funds, Nasdaq-100 futures",
      "unit": "contracts",
-     "as_of": "2026-12-01",
-     "value": -18061.0,
+     "as_of": "2026-12-08",
+     "value": -830.0,
      "note": "Contracts betting on a rise minus contracts betting on a fall, as of Tuesday. Situational awareness only: tested, it does not lead prices.",
      "since": "2006-06-16",
-     "rank_pct": 37,
+     "rank_pct": 55,
      "changes": {
-      "4w": -28134.0,
-      "13w": -3969.0,
-      "52w": -15021.0
+      "4w": -14797.0,
+      "13w": 31042.0,
+      "52w": 20476.0
      },
      "change_kind": "abs",
-     "move4_rank_pct": 71,
+     "move4_rank_pct": 44,
      "chart": [
-      [
-       "2023-12-15",
-       -40814.0
-      ],
       [
        "2023-12-22",
        -44775.0
@@ -11615,13 +11613,17 @@
       [
        "2026-12-04",
        -18061.0
+      ],
+      [
+       "2026-12-11",
+       -830.0
       ]
      ]
     }
    ],
    "takeaway": [
-    "S&P 500 fund (SPY) is down 7.7% over 13 weeks and 4.3% higher than a year ago.",
-    "Nasdaq-100 fund (QQQ) is down 11.4% over 13 weeks and 3.6% higher than a year ago."
+    "S&P 500 fund (SPY) is down 7.5% over 13 weeks and 4.6% higher than a year ago.",
+    "Nasdaq-100 fund (QQQ) is down 10.3% over 13 weeks and 4.9% higher than a year ago."
    ]
   },
   {
@@ -11816,7 +11818,7 @@
      "kind": "trade",
      "period": "2026-11",
      "window": "month",
-     "value": 50.85,
+     "value": 50.25,
      "note": "Monthly, filed by the 10th of the next month.",
      "previous": {
       "period": "2026-10",
@@ -11854,7 +11856,7 @@
    ],
    "explainer": "Growth compared with the same period a year earlier, from the lab's existing Taiwan, Korea and Japan data. Strong readings here mostly reflect AI-hardware demand.",
    "takeaway": [
-    "Compared with the same period last year: Taiwan 51% higher; Korea 62% higher; Japan 16% higher (13% in U.S. dollars).",
+    "Compared with the same period last year: Taiwan 50% higher; Korea 62% higher; Japan 16% higher (13% in U.S. dollars).",
     "About 3 points of Japan's export growth is only the weaker yen; the dollar figure is the truer read of demand."
    ]
   }
