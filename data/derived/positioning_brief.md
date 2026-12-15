@@ -1,10 +1,10 @@
-# Positioning brief, 2026-12-14 (U.S. Eastern)
+# Positioning brief, 2026-12-15 (U.S. Eastern)
 
-Stories counted: 149 (of 755 rows collected; the rest failed the relevance filter). This week (from 2026-12-14): 0 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
+Stories counted: 152 (of 765 rows collected; the rest failed the relevance filter). This week (from 2026-12-14): 1 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
 
 | Search | This week | Usual week |
 |---|---|---|
-| Prime brokerage data quoted in the press | 0 | 2.0 |
+| Prime brokerage data quoted in the press | 1 | 2.0 |
 | Reuters HEDGE FLOW column | 0 | 0.0 |
 | Goldman Hedge Fund Trend Monitor and VIP basket | 0 | 0.0 |
 | Morgan Stanley prime brokerage (MSPB) | 0 | 0.0 |
@@ -15,7 +15,7 @@ Stories counted: 149 (of 755 rows collected; the rest failed the relevance filte
 
 | Date | Outlet | Headline | Bank | Direction | Record-type wording |
 |---|---|---|---|---|---|
-| - | - | No stories this week | - | - | - |
+| 2026-12-14 | Yahoo Finance | [US Margin Debt Drops $119 Billion, Topping 2008, as Hedge Funds Flee AI Stocks](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlBBcXF3dk1oQjFjdDFTb0Z3cHlIQjV1cnY1UVVsTm0xUzQyTWE4YlJuY19xbm9lU29jdV9FNzd5Vm1sRUEwN05PNWh0U1FvTmhxZTJueW9UTnFXZkhYWmZFbktvamN6M25ONjM4LTFEU1lOSHpERWx5cGE2VnRwdFBLcnljRkRUSmszdFAxQ1ctNk0?oc=5) | - | selling | - |
 
 ## Coming up (next 21 days)
 
