@@ -7794,7 +7794,7 @@
       ],
       [
        "2024-01-12",
-       461.58
+       461.57
       ],
       [
        "2024-01-19",
@@ -7878,7 +7878,7 @@
       ],
       [
        "2024-06-07",
-       518.69
+       518.7
       ],
       [
        "2024-06-14",
@@ -11632,9 +11632,9 @@
    "explainer": "Big banks' prime-brokerage desks lend to hedge funds and see their trades. Their notes go to clients first and reach Reuters, the FT, Barron's and others days later. This strip counts those stories and shows the newest; it measures how much the press is talking about positioning, not the positions themselves.",
    "items": [],
    "loudness": {
-    "count": 1,
+    "count": 2,
     "baseline": 9.5,
-    "ratio": 0.11,
+    "ratio": 0.21,
     "label": "quieter than usual"
    },
    "weeks": [
@@ -11736,10 +11736,19 @@
     ],
     [
      "2026-12-20",
-     1
+     2
     ]
    ],
    "stories": [
+    {
+     "date": "2026-12-15",
+     "outlet": "HedgeCo.Net",
+     "title": "Hedge Funds Cut Gross Leverage to a One-Year Low and Sell Tech in Every Region, Goldman Prime Data Shows",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUG42MkFqU1YtaElJVUpaX3ItNmFqQlRJalFSVUxkZVBfblJLaVFjb3huN2hRbGVkNEMwUk5oNjZER2NWNDliTlJkS2lfak9jSWdHNWZDdW16TWZBTWtjT0dsV2I0U1NkeTdLb1ZTcEVabV9icTAyXzBMYjRwa0xUYUtMOGNkUG0zRDVXTWFVQWNkWF9rZFNaQktiNklMYnBKQTV2SUpTNHdpVldYUnNweERGb01IRHFZMnFqRGU5SldXVUtBTFUteVdnZDE3dFAtNGNkVzZnSnI?oc=5",
+     "banks": "Goldman Sachs",
+     "direction": "selling",
+     "extreme": false
+    },
     {
      "date": "2026-12-12",
      "outlet": "Yahoo Finance UK",
@@ -11775,15 +11784,6 @@
      "banks": "Goldman Sachs",
      "direction": "",
      "extreme": false
-    },
-    {
-     "date": "2026-12-14",
-     "outlet": "Yahoo Finance",
-     "title": "US Margin Debt Drops $119 Billion, Topping 2008, as Hedge Funds Flee AI Stocks",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlBBcXF3dk1oQjFjdDFTb0Z3cHlIQjV1cnY1UVVsTm0xUzQyTWE4YlJuY19xbm9lU29jdV9FNzd5Vm1sRUEwN05PNWh0U1FvTmhxZTJueW9UTnFXZkhYWmZFbktvamN6M25ONjM4LTFEU1lOSHpERWx5cGE2VnRwdFBLcnljRkRUSmszdFAxQ1ctNk0?oc=5",
-     "banks": "",
-     "direction": "selling",
-     "extreme": false
     }
    ],
    "calendar": [
@@ -11817,7 +11817,7 @@
     }
    ],
    "takeaway": [
-    "1 distinct positioning stories this week: quieter than usual (a usual week has 9.5)."
+    "2 distinct positioning stories this week: quieter than usual (a usual week has 9.5)."
    ]
   },
   {
