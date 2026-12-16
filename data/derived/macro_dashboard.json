@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "headlines": [
-  "The 2-year yield is 4.72% and is little changed over 13 weeks; the 10-year is 4.86% and is down 15 bp.",
-  "The 10-year pays 0.14 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
+  "The 2-year yield is 4.67% and is down 9 bp over 13 weeks; the 10-year is 4.84% and is down 17 bp.",
+  "The 10-year pays 0.17 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
   "Institutions, dollar-index futures: net long (betting on a rise), higher than 93% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
   "Hedge funds, WTI crude futures: net short (betting on a fall), lower than 99% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
-  "Compared with the same period last year: Taiwan 48% higher; Korea 62% higher; Japan 16% higher (13% in U.S. dollars)."
+  "Compared with the same period last year: Taiwan 46% higher; Korea 62% higher; Japan 12% higher (9% in U.S. dollars)."
  ],
  "panels": [
   {
@@ -15,18 +15,18 @@
     {
      "name": "2-year Treasury yield",
      "unit": "%",
-     "as_of": "2026-12-14",
-     "value": 4.72,
+     "as_of": "2026-12-15",
+     "value": 4.67,
      "note": "",
      "since": "1990-01-05",
-     "rank_pct": 70,
+     "rank_pct": 69,
      "changes": {
-      "4w": 0.09,
-      "13w": -0.04,
-      "52w": 1.24
+      "4w": 0.04,
+      "13w": -0.09,
+      "52w": 1.19
      },
      "change_kind": "abs",
-     "move4_rank_pct": 36,
+     "move4_rank_pct": 19,
      "chart": [
       [
        "2023-12-29",
@@ -650,25 +650,25 @@
       ],
       [
        "2026-12-18",
-       4.72
+       4.67
       ]
      ]
     },
     {
      "name": "10-year Treasury yield",
      "unit": "%",
-     "as_of": "2026-12-14",
-     "value": 4.86,
+     "as_of": "2026-12-15",
+     "value": 4.84,
      "note": "",
      "since": "1990-01-05",
-     "rank_pct": 66,
+     "rank_pct": 65,
      "changes": {
-      "4w": -0.06,
-      "13w": -0.15,
-      "52w": 0.7
+      "4w": -0.08,
+      "13w": -0.17,
+      "52w": 0.68
      },
      "change_kind": "abs",
-     "move4_rank_pct": 18,
+     "move4_rank_pct": 26,
      "chart": [
       [
        "2023-12-29",
@@ -1292,25 +1292,25 @@
       ],
       [
        "2026-12-18",
-       4.86
+       4.84
       ]
      ]
     },
     {
      "name": "Gap: 10-year minus 2-year",
      "unit": "percentage points",
-     "as_of": "2026-12-14",
-     "value": 0.14,
+     "as_of": "2026-12-15",
+     "value": 0.17,
      "note": "",
      "since": "1990-01-05",
-     "rank_pct": 17,
+     "rank_pct": 20,
      "changes": {
-      "4w": -0.15,
-      "13w": -0.11,
-      "52w": -0.54
+      "4w": -0.12,
+      "13w": -0.08,
+      "52w": -0.51
      },
      "change_kind": "abs",
-     "move4_rank_pct": 73,
+     "move4_rank_pct": 63,
      "chart": [
       [
        "2023-12-29",
@@ -1934,7 +1934,7 @@
       ],
       [
        "2026-12-18",
-       0.14
+       0.17
       ]
      ],
      "inverted": false,
@@ -1946,18 +1946,18 @@
     {
      "name": "Gap: 10-year minus 3-month",
      "unit": "percentage points",
-     "as_of": "2026-12-14",
-     "value": 0.47,
+     "as_of": "2026-12-15",
+     "value": 0.45,
      "note": "",
      "since": "1990-01-05",
      "rank_pct": 23,
      "changes": {
-      "4w": -0.13,
-      "13w": -0.4,
-      "52w": -0.07
+      "4w": -0.15,
+      "13w": -0.42,
+      "52w": -0.09
      },
      "change_kind": "abs",
-     "move4_rank_pct": 42,
+     "move4_rank_pct": 47,
      "chart": [
       [
        "2023-12-29",
@@ -2581,7 +2581,7 @@
       ],
       [
        "2026-12-18",
-       0.47
+       0.45
       ]
      ],
      "inverted": false,
@@ -2593,8 +2593,8 @@
    ],
    "explainer": "The 2-year yield tracks where the bond market expects the Federal Reserve's rate to be over the next two years. The 10-year reflects long-run growth and inflation expectations. When the gap between them turns negative (an inverted curve), the market expects rate cuts, usually because it expects a slowdown. Inversions have come before most U.S. recessions of the past 50 years, with lead times from months to about two years, and some false alarms.",
    "takeaway": [
-    "The 2-year yield is 4.72% and is little changed over 13 weeks; the 10-year is 4.86% and is down 15 bp.",
-    "The 10-year pays 0.14 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
+    "The 2-year yield is 4.67% and is down 9 bp over 13 weeks; the 10-year is 4.84% and is down 17 bp.",
+    "The 10-year pays 0.17 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
     "The shape of the curve barely changed over 13 weeks."
    ]
   },
@@ -5183,7 +5183,7 @@
     {
      "name": "Gold held by GLD",
      "unit": "tonnes",
-     "as_of": "2026-12-14",
+     "as_of": "2026-12-15",
      "value": 1028.74,
      "note": "Money into or out of GLD, measured in gold held. Tested: money moving in or out tends to keep moving the same way for weeks.",
      "since": "2004-11-19",
@@ -7794,7 +7794,7 @@
       ],
       [
        "2024-01-12",
-       461.57
+       461.58
       ],
       [
        "2024-01-19",
@@ -7802,7 +7802,7 @@
       ],
       [
        "2024-01-26",
-       471.97
+       471.96
       ],
       [
        "2024-02-02",
@@ -7878,7 +7878,7 @@
       ],
       [
        "2024-06-07",
-       518.7
+       518.69
       ],
       [
        "2024-06-14",
@@ -8624,7 +8624,7 @@
       ],
       [
        "2024-12-06",
-       521.2
+       521.21
       ],
       [
        "2024-12-13",
@@ -11829,7 +11829,7 @@
      "kind": "trade",
      "period": "2026-11",
      "window": "month",
-     "value": 48.0,
+     "value": 46.0,
      "note": "Monthly, filed by the 10th of the next month.",
      "previous": {
       "period": "2026-10",
@@ -11854,21 +11854,20 @@
      "name": "Japan: total exports",
      "kind": "trade",
      "period": "2026-11",
-     "window": "first 20 days",
-     "value": 16.44,
+     "window": "full month",
+     "value": 11.54,
      "note": "Growth in yen and in U.S. dollars; the difference is the weaker yen.",
      "previous": {
       "period": "2026-11",
-      "window": "first 10 days",
-      "value": 20.05
+      "window": "first 20 days",
+      "value": 16.44
      },
-     "value_usd": 13.26
+     "value_usd": 8.81
     }
    ],
    "explainer": "Growth compared with the same period a year earlier, from the lab's existing Taiwan, Korea and Japan data. Strong readings here mostly reflect AI-hardware demand.",
    "takeaway": [
-    "Compared with the same period last year: Taiwan 48% higher; Korea 62% higher; Japan 16% higher (13% in U.S. dollars).",
-    "About 3 points of Japan's export growth is only the weaker yen; the dollar figure is the truer read of demand."
+    "Compared with the same period last year: Taiwan 46% higher; Korea 62% higher; Japan 12% higher (9% in U.S. dollars)."
    ]
   }
  ],

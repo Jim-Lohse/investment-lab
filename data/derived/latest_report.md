@@ -1,6 +1,6 @@
 # Demand-signal snapshot: Taiwan monthly revenue + Korea exports + Japan + U.S. trade
 
-_Generated 2026-12-15 by `signals/compute_signals.py`._
+_Generated 2026-12-16 by `signals/compute_signals.py`._
 _Derived data; the underlying records in `data/` are the source of truth._
 
 ## Taiwan monthly revenue — 2026-11
@@ -14,7 +14,7 @@ _Derived data; the underlying records in `data/` are the source of truth._
 | network_interconnect | 3 | 93.07 | 68.88 | 100.0 |
 | photonics_epi | 2 | 122.78 | 133.24 | 100.0 |
 | photonics_cpo | 8 | 59.32 | 58.39 | 100.0 |
-| all_listed | 1971 | 48.00 | 15.97 | 70.7 |
+| all_listed | 1978 | 46.00 | 15.73 | 70.4 |
 
 _2026-10 ai_compute agg YoY: 55.69%_
 
@@ -58,26 +58,26 @@ _YoY in yen is what MOF publishes. YoY in USD restates the same series at the re
 
 | Period | Window | Source | Item | JPY m | YoY % (yen) | YoY % (USD) | FX pt | YoY % (MOF) |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 2026-10 | MONTH | press_release | BAL:Grand Total | -480722 | 112.64 | 103.94 | 8.70 | 59.20 |
-| 2026-10 | MONTH | press_release | E:(IC) | 708150 | 50.24 | 44.09 | 6.15 | 50.20 |
-| 2026-10 | MONTH | press_release | E:ELECTRICAL MEASURING | 236451 | 31.30 | 25.92 | 5.38 | 31.30 |
-| 2026-10 | MONTH | press_release | E:Grand Total | 11765501 | 20.47 | 15.54 | 4.93 | 20.50 |
-| 2026-10 | MONTH | press_release | E:SCIENTIFIC, OPTICAL INST | 268287 | 20.98 | 16.03 | 4.95 | 21 |
-| 2026-10 | MONTH | press_release | E:SEMICON MACHINERY ETC | 544155 | 49.68 | 43.55 | 6.13 | 49.70 |
-| 2026-10 | MONTH | press_release | E:SEMICONDUCTORS ETC | 929565 | 49.68 | 43.55 | 6.13 | 49.70 |
-| 2026-10 | MONTH | press_release | E:TELEPHONY, TELEGRAPHY | 38697 | 43.42 | 37.55 | 5.87 | 43.40 |
-| 2026-10 | MONTH | press_release | I:(IC) | 521594 | 67.57 | 60.71 | 6.86 | 67.50 |
-| 2026-10 | MONTH | press_release | I:ELECTRICAL MEASURING | 113291 | 7.78 | 3.36 | 4.42 | 7.70 |
-| 2026-10 | MONTH | press_release | I:Grand Total | 12246223 | 22.56 | 17.54 | 5.02 | 21.60 |
-| 2026-10 | MONTH | press_release | I:SCIENTIFIC, OPTICAL INST | 244310 | 11.00 | 6.46 | 4.54 | 10.80 |
-| 2026-10 | MONTH | press_release | I:SEMICONDUCTORS ETC | 580332 | 60.03 | 53.48 | 6.55 | 60 |
-| 2026-10 | MONTH | press_release | I:TELEPHONY, TELEGRAPHY | 546552 | -10.04 | -13.72 | 3.68 | -10 |
 | 2026-11 | D10 | press_release | BAL:Grand Total | -541506 | 371.32 | 357.95 | 13.37 | 273.70 |
 | 2026-11 | D10 | press_release | E:Grand Total | 3418332 | 20.05 | 16.64 | 3.41 | 20.20 |
 | 2026-11 | D10 | press_release | I:Grand Total | 3959838 | 33.67 | 29.88 | 3.79 | 32.40 |
 | 2026-11 | D20 | press_release | BAL:Grand Total | -1108567 | 208.49 | 200.05 | 8.44 | 175.50 |
 | 2026-11 | D20 | press_release | E:Grand Total | 7326130 | 16.44 | 13.26 | 3.18 | 16.50 |
 | 2026-11 | D20 | press_release | I:Grand Total | 8434697 | 26.82 | 23.35 | 3.47 | 26.10 |
+| 2026-11 | MONTH | press_release | BAL:Grand Total | -1216590 | -484.15 | -474.74 | -9.41 |  |
+| 2026-11 | MONTH | press_release | E:(IC) | 655191 | 53.46 | 49.70 | 3.76 | 53.60 |
+| 2026-11 | MONTH | press_release | E:ELECTRICAL MEASURING | 216998 | 22.12 | 19.13 | 2.99 | 22.10 |
+| 2026-11 | MONTH | press_release | E:Grand Total | 10829568 | 11.54 | 8.81 | 2.73 | 11.50 |
+| 2026-11 | MONTH | press_release | E:SCIENTIFIC, OPTICAL INST | 255783 | 8.85 | 6.19 | 2.66 | 8.90 |
+| 2026-11 | MONTH | press_release | E:SEMICON MACHINERY ETC | 492556 | 29.89 | 26.71 | 3.18 | 29.90 |
+| 2026-11 | MONTH | press_release | E:SEMICONDUCTORS ETC | 848989 | 47.13 | 43.53 | 3.60 | 47.20 |
+| 2026-11 | MONTH | press_release | E:TELEPHONY, TELEGRAPHY | 36392 | 26.71 | 23.61 | 3.10 | 26.70 |
+| 2026-11 | MONTH | press_release | I:(IC) | 564085 | 64.78 | 60.75 | 4.03 | 64.70 |
+| 2026-11 | MONTH | press_release | I:ELECTRICAL MEASURING | 108703 | 11.65 | 8.92 | 2.73 | 11.40 |
+| 2026-11 | MONTH | press_release | I:Grand Total | 12046158 | 28.25 | 25.11 | 3.14 | 27.50 |
+| 2026-11 | MONTH | press_release | I:SCIENTIFIC, OPTICAL INST | 235611 | 8.93 | 6.26 | 2.67 | 8.70 |
+| 2026-11 | MONTH | press_release | I:SEMICONDUCTORS ETC | 621324 | 58.32 | 54.45 | 3.87 | 58.30 |
+| 2026-11 | MONTH | press_release | I:TELEPHONY, TELEGRAPHY | 435449 | -3.05 | -5.42 | 2.37 | -3.10 |
 | 2026-10 | MONTH | timeseries:world_exports_by_commodity | E:半導体等製造装置 | 544155 | 49.68 | 43.55 | 6.13 |  |
 | 2026-10 | MONTH | timeseries:world_exports_by_commodity | E:半導体等電子部品 | 929565 | 49.68 | 43.55 | 6.13 |  |
 | 2026-10 | MONTH | timeseries:world_exports_by_commodity | E:科学光学機器 | 268287 | 20.98 | 16.03 | 4.95 |  |
@@ -104,7 +104,7 @@ _YoY in yen is what MOF publishes. YoY in USD restates the same series at the re
 | 2026-10 | MONTH | estat_hs:PROV9 | I:HS9001 | 34295 |  |  |  |  |
 | 2026-10 | MONTH | estat_hs:PROV9 | I:HS9013 | 14495 |  |  |  |  |
 
-_Reference rate, newest window stored: 158.88 yen per USD (2026-11)._
+_Reference rate, newest window stored: 159.01 yen per USD (2026-11)._
 
 ## U.S. trade by HTS code (Census) — demand side
 
