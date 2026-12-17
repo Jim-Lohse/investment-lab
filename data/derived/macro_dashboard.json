@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "headlines": [
   "The 2-year yield is 4.71% and is down 5 bp over 13 weeks; the 10-year is 4.90% and is down 11 bp.",
   "The 10-year pays 0.19 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
@@ -2605,18 +2605,18 @@
     {
      "name": "Dollar fund (UUP)",
      "unit": "USD",
-     "as_of": "2026-12-16",
-     "value": 30.5,
+     "as_of": "2026-12-17",
+     "value": 30.43,
      "note": "Price including dividends.",
      "since": "2007-03-02",
      "rank_pct": 100,
      "changes": {
-      "4w": 2.97,
-      "13w": 7.43,
-      "52w": 12.38
+      "4w": 2.73,
+      "13w": 7.19,
+      "52w": 12.12
      },
      "change_kind": "pct",
-     "move4_rank_pct": 86,
+     "move4_rank_pct": 84,
      "chart": [
       [
        "2023-12-29",
@@ -3240,7 +3240,7 @@
       ],
       [
        "2026-12-18",
-       30.5
+       30.43
       ]
      ]
     },
@@ -4530,7 +4530,7 @@
     }
    ],
    "takeaway": [
-    "Dollar fund (UUP) is up 7.4% over 13 weeks and 12.4% higher than a year ago.",
+    "Dollar fund (UUP) is up 7.2% over 13 weeks and 12.1% higher than a year ago.",
     "Institutions, dollar-index futures: net long (betting on a rise), higher than 92% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
@@ -4541,18 +4541,18 @@
     {
      "name": "Gold fund (GLD)",
      "unit": "USD",
-     "as_of": "2026-12-16",
-     "value": 335.07,
+     "as_of": "2026-12-17",
+     "value": 335.97,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 94,
      "changes": {
-      "4w": 3.78,
-      "13w": -16.48,
-      "52w": -16.03
+      "4w": 4.06,
+      "13w": -16.25,
+      "52w": -15.8
      },
      "change_kind": "pct",
-     "move4_rank_pct": 60,
+     "move4_rank_pct": 63,
      "chart": [
       [
        "2023-12-29",
@@ -5176,14 +5176,14 @@
       ],
       [
        "2026-12-18",
-       335.07
+       335.97
       ]
      ]
     },
     {
      "name": "Gold held by GLD",
      "unit": "tonnes",
-     "as_of": "2026-12-15",
+     "as_of": "2026-12-16",
      "value": 1028.74,
      "note": "Money into or out of GLD, measured in gold held. Tested: money moving in or out tends to keep moving the same way for weeks.",
      "since": "2004-11-19",
@@ -6466,7 +6466,7 @@
     }
    ],
    "takeaway": [
-    "Gold fund (GLD) is down 16.5% over 13 weeks and 16.0% lower than a year ago.",
+    "Gold fund (GLD) is down 16.2% over 13 weeks and 15.8% lower than a year ago.",
     "Gold held by GLD is down 0.6% over 4 weeks: money flowing out."
    ]
   },
@@ -6477,18 +6477,18 @@
     {
      "name": "Oil fund (USO)",
      "unit": "USD",
-     "as_of": "2026-12-16",
-     "value": 132.34,
+     "as_of": "2026-12-17",
+     "value": 135.8,
      "note": "Price including dividends.",
      "since": "2006-04-14",
-     "rank_pct": 53,
+     "rank_pct": 54,
      "changes": {
-      "4w": -5.22,
-      "13w": -13.96,
-      "52w": 94.53
+      "4w": -2.74,
+      "13w": -11.71,
+      "52w": 99.62
      },
      "change_kind": "pct",
-     "move4_rank_pct": 45,
+     "move4_rank_pct": 23,
      "chart": [
       [
        "2023-12-29",
@@ -7112,7 +7112,7 @@
       ],
       [
        "2026-12-18",
-       132.34
+       135.8
       ]
      ]
     },
@@ -7760,7 +7760,7 @@
     }
    ],
    "takeaway": [
-    "Oil fund (USO) is down 14.0% over 13 weeks and 94.5% higher than a year ago.",
+    "Oil fund (USO) is down 11.7% over 13 weeks and 99.6% higher than a year ago.",
     "Hedge funds, WTI crude futures: net short (betting on a fall), lower than 99% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
@@ -7771,18 +7771,18 @@
     {
      "name": "S&P 500 fund (SPY)",
      "unit": "USD",
-     "as_of": "2026-12-16",
-     "value": 696.15,
+     "as_of": "2026-12-17",
+     "value": 706.51,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 97,
      "changes": {
-      "4w": 0.92,
-      "13w": -8.6,
-      "52w": 3.08
+      "4w": 2.42,
+      "13w": -7.24,
+      "52w": 4.62
      },
      "change_kind": "pct",
-     "move4_rank_pct": 16,
+     "move4_rank_pct": 46,
      "chart": [
       [
        "2023-12-29",
@@ -7878,7 +7878,7 @@
       ],
       [
        "2024-06-07",
-       518.69
+       518.7
       ],
       [
        "2024-06-14",
@@ -8142,7 +8142,7 @@
       ],
       [
        "2025-09-12",
-       648.59
+       648.6
       ],
       [
        "2025-09-19",
@@ -8406,25 +8406,25 @@
       ],
       [
        "2026-12-18",
-       696.15
+       706.51
       ]
      ]
     },
     {
      "name": "Nasdaq-100 fund (QQQ)",
      "unit": "USD",
-     "as_of": "2026-12-16",
-     "value": 638.94,
+     "as_of": "2026-12-17",
+     "value": 652.84,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 97,
      "changes": {
-      "4w": 5.01,
-      "13w": -11.34,
-      "52w": 4.03
+      "4w": 7.3,
+      "13w": -9.42,
+      "52w": 6.3
      },
      "change_kind": "pct",
-     "move4_rank_pct": 67,
+     "move4_rank_pct": 84,
      "chart": [
       [
        "2023-12-29",
@@ -9048,7 +9048,7 @@
       ],
       [
        "2026-12-18",
-       638.94
+       652.84
       ]
      ]
     },
@@ -11622,8 +11622,8 @@
     }
    ],
    "takeaway": [
-    "S&P 500 fund (SPY) is down 8.6% over 13 weeks and 3.1% higher than a year ago.",
-    "Nasdaq-100 fund (QQQ) is down 11.3% over 13 weeks and 4.0% higher than a year ago."
+    "S&P 500 fund (SPY) is down 7.2% over 13 weeks and 4.6% higher than a year ago.",
+    "Nasdaq-100 fund (QQQ) is down 9.4% over 13 weeks and 6.3% higher than a year ago."
    ]
   },
   {
@@ -11777,12 +11777,12 @@
      "extreme": false
     },
     {
-     "date": "2026-12-03",
-     "outlet": "Hedge Fund Alpha",
-     "title": "Hedge Funds\u2019 Favorite Stocks Fall 3% in 2026 As AI Trade Unwinds, Goldman Sachs Says",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmeldmQ19wdW96cDU0Y0J0enpoLTFrSWhiSFl2UEt6XzgtSG9ZME5wTGpDYTZZOTBWRFNKLXdDaWt5alBNc3ZPd0RGYUxOWDY4VTJRY2tfR2pQN3dXZHR4VFFBSmpzbkE?oc=5",
-     "banks": "Goldman Sachs",
-     "direction": "",
+     "date": "2026-12-14",
+     "outlet": "Yahoo Finance",
+     "title": "US Margin Debt Drops $119 Billion, Topping 2008, as Hedge Funds Flee AI Stocks",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlBBcXF3dk1oQjFjdDFTb0Z3cHlIQjV1cnY1UVVsTm0xUzQyTWE4YlJuY19xbm9lU29jdV9FNzd5Vm1sRUEwN05PNWh0U1FvTmhxZTJueW9UTnFXZkhYWmZFbktvamN6M25ONjM4LTFEU1lOSHpERWx5cGE2VnRwdFBLcnljRkRUSmszdFAxQ1ctNk0?oc=5",
+     "banks": "",
+     "direction": "selling",
      "extreme": false
     }
    ],
