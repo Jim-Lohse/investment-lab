@@ -5,7 +5,7 @@
   "The 10-year pays 0.18 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
   "Institutions, dollar-index futures: net long (betting on a rise), higher than 92% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
   "Hedge funds, WTI crude futures: net short (betting on a fall), lower than 99% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
-  "Nasdaq-100 fund (QQQ) is down 7.4% over 13 weeks and 8.7% higher than a year ago. Its latest 4-week move is larger than 93% of past 4-week moves, which is unusually large.",
+  "Nasdaq-100 fund (QQQ) is down 6.4% over 13 weeks and 9.9% higher than a year ago. Its latest 4-week move is larger than 95% of past 4-week moves, which is unusually large.",
   "Compared with the same period last year: Taiwan 46% higher; Korea 62% higher; Japan 12% higher (9% in U.S. dollars)."
  ],
  "panels": [
@@ -2606,18 +2606,18 @@
     {
      "name": "Dollar fund (UUP)",
      "unit": "USD",
-     "as_of": "2026-12-17",
-     "value": 30.34,
+     "as_of": "2026-12-18",
+     "value": 30.43,
      "note": "Price including dividends.",
      "since": "2007-03-02",
      "rank_pct": 100,
      "changes": {
-      "4w": 2.43,
-      "13w": 6.87,
-      "52w": 11.79
+      "4w": 2.73,
+      "13w": 7.19,
+      "52w": 12.12
      },
      "change_kind": "pct",
-     "move4_rank_pct": 80,
+     "move4_rank_pct": 84,
      "chart": [
       [
        "2023-12-29",
@@ -3241,7 +3241,7 @@
       ],
       [
        "2026-12-18",
-       30.34
+       30.43
       ]
      ]
     },
@@ -4531,7 +4531,7 @@
     }
    ],
    "takeaway": [
-    "Dollar fund (UUP) is up 6.9% over 13 weeks and 11.8% higher than a year ago.",
+    "Dollar fund (UUP) is up 7.2% over 13 weeks and 12.1% higher than a year ago.",
     "Institutions, dollar-index futures: net long (betting on a rise), higher than 92% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
@@ -4542,18 +4542,18 @@
     {
      "name": "Gold fund (GLD)",
      "unit": "USD",
-     "as_of": "2026-12-17",
-     "value": 339.19,
+     "as_of": "2026-12-18",
+     "value": 334.7,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 94,
      "changes": {
-      "4w": 5.05,
-      "13w": -15.45,
-      "52w": -14.99
+      "4w": 3.66,
+      "13w": -16.57,
+      "52w": -16.12
      },
      "change_kind": "pct",
-     "move4_rank_pct": 71,
+     "move4_rank_pct": 59,
      "chart": [
       [
        "2023-12-29",
@@ -5177,7 +5177,7 @@
       ],
       [
        "2026-12-18",
-       339.19
+       334.7
       ]
      ]
     },
@@ -6467,7 +6467,7 @@
     }
    ],
    "takeaway": [
-    "Gold fund (GLD) is down 15.4% over 13 weeks and 15.0% lower than a year ago.",
+    "Gold fund (GLD) is down 16.6% over 13 weeks and 16.1% lower than a year ago.",
     "Gold held by GLD is down 0.9% over 4 weeks: money flowing out."
    ]
   },
@@ -6478,18 +6478,18 @@
     {
      "name": "Oil fund (USO)",
      "unit": "USD",
-     "as_of": "2026-12-17",
-     "value": 136.02,
+     "as_of": "2026-12-18",
+     "value": 136.95,
      "note": "Price including dividends.",
      "since": "2006-04-14",
      "rank_pct": 54,
      "changes": {
-      "4w": -2.59,
-      "13w": -11.57,
-      "52w": 99.94
+      "4w": -1.92,
+      "13w": -10.97,
+      "52w": 101.31
      },
      "change_kind": "pct",
-     "move4_rank_pct": 22,
+     "move4_rank_pct": 16,
      "chart": [
       [
        "2023-12-29",
@@ -7113,7 +7113,7 @@
       ],
       [
        "2026-12-18",
-       136.02
+       136.95
       ]
      ]
     },
@@ -7761,7 +7761,7 @@
     }
    ],
    "takeaway": [
-    "Oil fund (USO) is down 11.6% over 13 weeks and 99.9% higher than a year ago.",
+    "Oil fund (USO) is down 11.0% over 13 weeks and 101.3% higher than a year ago.",
     "Hedge funds, WTI crude futures: net short (betting on a fall), lower than 99% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
@@ -7772,18 +7772,18 @@
     {
      "name": "S&P 500 fund (SPY)",
      "unit": "USD",
-     "as_of": "2026-12-17",
-     "value": 719.14,
+     "as_of": "2026-12-18",
+     "value": 725.94,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 97,
      "changes": {
-      "4w": 4.25,
-      "13w": -5.59,
-      "52w": 6.49
+      "4w": 5.24,
+      "13w": -4.69,
+      "52w": 7.5
      },
      "change_kind": "pct",
-     "move4_rank_pct": 73,
+     "move4_rank_pct": 82,
      "chart": [
       [
        "2023-12-29",
@@ -8019,7 +8019,7 @@
       ],
       [
        "2025-02-07",
-       589.19
+       589.2
       ],
       [
        "2025-02-14",
@@ -8143,7 +8143,7 @@
       ],
       [
        "2025-09-12",
-       648.6
+       648.59
       ],
       [
        "2025-09-19",
@@ -8407,25 +8407,25 @@
       ],
       [
        "2026-12-18",
-       719.14
+       725.94
       ]
      ]
     },
     {
      "name": "Nasdaq-100 fund (QQQ)",
      "unit": "USD",
-     "as_of": "2026-12-17",
-     "value": 667.39,
+     "as_of": "2026-12-18",
+     "value": 674.71,
      "note": "Price including dividends.",
      "since": "2006-01-06",
-     "rank_pct": 97,
+     "rank_pct": 98,
      "changes": {
-      "4w": 9.69,
-      "13w": -7.4,
-      "52w": 8.67
+      "4w": 10.89,
+      "13w": -6.38,
+      "52w": 9.86
      },
      "change_kind": "pct",
-     "move4_rank_pct": 93,
+     "move4_rank_pct": 95,
      "chart": [
       [
        "2023-12-29",
@@ -9049,7 +9049,7 @@
       ],
       [
        "2026-12-18",
-       667.39
+       674.71
       ]
      ]
     },
@@ -11623,8 +11623,8 @@
     }
    ],
    "takeaway": [
-    "S&P 500 fund (SPY) is down 5.6% over 13 weeks and 6.5% higher than a year ago.",
-    "Nasdaq-100 fund (QQQ) is down 7.4% over 13 weeks and 8.7% higher than a year ago. Its latest 4-week move is larger than 93% of past 4-week moves, which is unusually large."
+    "S&P 500 fund (SPY) is down 4.7% over 13 weeks and 7.5% higher than a year ago.",
+    "Nasdaq-100 fund (QQQ) is down 6.4% over 13 weeks and 9.9% higher than a year ago. Its latest 4-week move is larger than 95% of past 4-week moves, which is unusually large."
    ]
   },
   {
@@ -11633,10 +11633,10 @@
    "explainer": "Big banks' prime-brokerage desks lend to hedge funds and see their trades. Their notes go to clients first and reach Reuters, the FT, Barron's and others days later. This strip counts those stories and shows the newest; it measures how much the press is talking about positioning, not the positions themselves.",
    "items": [],
    "loudness": {
-    "count": 3,
+    "count": 6,
     "baseline": 9.5,
-    "ratio": 0.32,
-    "label": "quieter than usual"
+    "ratio": 0.63,
+    "label": "about normal"
    },
    "weeks": [
     [
@@ -11737,10 +11737,19 @@
     ],
     [
      "2026-12-20",
-     3
+     6
     ]
    ],
    "stories": [
+    {
+     "date": "2026-12-17",
+     "outlet": "Business Insider Africa",
+     "title": "The number of hedge funds betting against Magnificent 7 stocks hit a 2026 record last month",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaWM0clhoTnY5azcyclFfQXF2ak1sY0pKaHVDa0tock1FOXpyUm1QUHZ6M3UwWFFwUFhIR215S09ONl9Lc0pqZFlIT2ZhVDhZWDNwTl83Y2pJTFVfeVUxd3plRzYxbmVQSjM4Ul9rUUdvSmV3MEtEWTN0VHdlVUJMaEhQdjNHVHNiN291bTFYNWpIc2QzUWRXWEcteG12eDNMcFVkcGhOYlpxRWxfeXFkZzBlYnl4bU8zZ1FiYjF3bnYxSVk2LVJMellYVktiVEpHamc?oc=5",
+     "banks": "",
+     "direction": "",
+     "extreme": true
+    },
     {
      "date": "2026-12-15",
      "outlet": "HedgeCo.Net",
@@ -11776,15 +11785,6 @@
      "banks": "Morgan Stanley",
      "direction": "mixed",
      "extreme": false
-    },
-    {
-     "date": "2026-12-17",
-     "outlet": "Financial Times",
-     "title": "RBC aims to elbow in to Wall Street\u2019s lucrative hedge fund servicing business",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMW1qWjRoNjR6TnpyTW9yMVJKR0lFQVpfaUYyT2cwYzAzN1plYlpxczNYM21ybE9IbUl2cy1aVm1wWEg5akdwT0VOVU1SWGdrNTRFalFzQlp1VVk5bFFVS3NuUGhCdGQtRE5ZVHNwUDlRNHVaaFJLaE9rQUFsVzZfUERKdGk?oc=5",
-     "banks": "",
-     "direction": "",
-     "extreme": false
     }
    ],
    "calendar": [
@@ -11818,7 +11818,8 @@
     }
    ],
    "takeaway": [
-    "3 distinct positioning stories this week: quieter than usual (a usual week has 9.5)."
+    "6 distinct positioning stories this week: about normal (a usual week has 9.5).",
+    "Record-type wording in the last two weeks: \"The number of hedge funds betting against Magnificent 7 stocks hit a 2026 record last month\" (Business Insider Africa, 2026-12-17)."
    ]
   },
   {
