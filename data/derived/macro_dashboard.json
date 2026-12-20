@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "headlines": [
   "The 2-year yield is 4.81% and is up 5 bp over 13 weeks; the 10-year is 4.98% and is little changed.",
   "The 10-year pays 0.17 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
@@ -7795,7 +7795,7 @@
       ],
       [
        "2024-01-12",
-       460.08
+       460.07
       ],
       [
        "2024-01-19",
@@ -11778,12 +11778,12 @@
      "extreme": false
     },
     {
-     "date": "2026-12-06",
-     "outlet": "The Dark Side Of The Boom",
-     "title": "Still No Chase: Morgan Stanley Finds Hedge Funds Selling More Hyperscalers Into the Rebound",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdm45MldJNXRxcTdfX1JtaUltRGNaeGwydjV5Yy0xc3kxbU9iS1VuWjZ5Z0hITnhmeWV3RkR0TXRVcURTZng5X3dzUkR2azVsS2xJVC1WYWliUWJSSnVLY1N5NU1RdkhuOEZwUTRYMVpFVWNvRG1sUTg5OVhVWTVPUkNSNk0zdw?oc=5",
-     "banks": "Morgan Stanley",
-     "direction": "mixed",
+     "date": "2026-12-18",
+     "outlet": "Hedgeweek",
+     "title": "RBC targets $48bn prime brokerage market with US and European expansion",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMkJTaWs4ZWJRcW1scDdiU2NCS21SbGVnd1VOOGpDNWJCUDc5YXdpT0VmSk5KMW1tMUVDQVlRdU5rMzFNN1NrNEFaWVAxN1pWU01ybkpzUzJPSm0wN2Uxd1lETldMSzlvYmgzMUtKR3BrV09QajE5c3kzZEp1clRBRVd4S0JrWndOT004ZE5Ga25Ba3lDS0NwZlFCdm0tdw?oc=5",
+     "banks": "",
+     "direction": "",
      "extreme": false
     }
    ],
