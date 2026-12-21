@@ -1,11 +1,11 @@
 {
  "generated": "2026-12-21",
  "headlines": [
-  "The 2-year yield is 4.81% and is up 5 bp over 13 weeks; the 10-year is 4.98% and is little changed.",
-  "The 10-year pays 0.17 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
+  "The 2-year yield is 4.86% and is up 5 bp over 13 weeks; the 10-year is 5.02% and is down 15 bp.",
+  "The 10-year pays 0.16 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
   "Institutions, dollar-index futures: net long (betting on a rise), higher than 94% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
   "Hedge funds, WTI crude futures: net short (betting on a fall), lower than 99% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
-  "Compared with the same period last year: Taiwan 46% higher; Korea 62% higher; Japan 12% higher (9% in U.S. dollars)."
+  "Compared with the same period last year: Taiwan 46% higher; Korea 84% higher; Japan 12% higher (9% in U.S. dollars)."
  ],
  "panels": [
   {
@@ -15,23 +15,19 @@
     {
      "name": "2-year Treasury yield",
      "unit": "%",
-     "as_of": "2026-12-18",
-     "value": 4.81,
+     "as_of": "2026-12-21",
+     "value": 4.86,
      "note": "",
      "since": "1990-01-05",
-     "rank_pct": 72,
+     "rank_pct": 73,
      "changes": {
-      "4w": 0.18,
+      "4w": 0.17,
       "13w": 0.05,
-      "52w": 1.33
+      "52w": 1.4
      },
      "change_kind": "abs",
-     "move4_rank_pct": 61,
+     "move4_rank_pct": 58,
      "chart": [
-      [
-       "2023-12-29",
-       4.23
-      ],
       [
        "2024-01-05",
        4.4
@@ -651,29 +647,29 @@
       [
        "2026-12-18",
        4.81
+      ],
+      [
+       "2026-12-25",
+       4.86
       ]
      ]
     },
     {
      "name": "10-year Treasury yield",
      "unit": "%",
-     "as_of": "2026-12-18",
-     "value": 4.98,
+     "as_of": "2026-12-21",
+     "value": 5.02,
      "note": "",
      "since": "1990-01-05",
-     "rank_pct": 67,
+     "rank_pct": 68,
      "changes": {
-      "4w": 0.06,
-      "13w": -0.03,
-      "52w": 0.82
+      "4w": 0.08,
+      "13w": -0.15,
+      "52w": 0.88
      },
      "change_kind": "abs",
-     "move4_rank_pct": 21,
+     "move4_rank_pct": 25,
      "chart": [
-      [
-       "2023-12-29",
-       3.88
-      ],
       [
        "2024-01-05",
        4.05
@@ -1293,29 +1289,29 @@
       [
        "2026-12-18",
        4.98
+      ],
+      [
+       "2026-12-25",
+       5.02
       ]
      ]
     },
     {
      "name": "Gap: 10-year minus 2-year",
      "unit": "percentage points",
-     "as_of": "2026-12-18",
-     "value": 0.17,
+     "as_of": "2026-12-21",
+     "value": 0.16,
      "note": "",
      "since": "1990-01-05",
-     "rank_pct": 20,
+     "rank_pct": 19,
      "changes": {
-      "4w": -0.12,
-      "13w": -0.08,
-      "52w": -0.51
+      "4w": -0.09,
+      "13w": -0.2,
+      "52w": -0.52
      },
      "change_kind": "abs",
-     "move4_rank_pct": 63,
+     "move4_rank_pct": 51,
      "chart": [
-      [
-       "2023-12-29",
-       -0.35
-      ],
       [
        "2024-01-05",
        -0.35
@@ -1935,6 +1931,10 @@
       [
        "2026-12-18",
        0.17
+      ],
+      [
+       "2026-12-25",
+       0.16
       ]
      ],
      "inverted": false,
@@ -1946,23 +1946,19 @@
     {
      "name": "Gap: 10-year minus 3-month",
      "unit": "percentage points",
-     "as_of": "2026-12-18",
-     "value": 0.56,
+     "as_of": "2026-12-21",
+     "value": 0.57,
      "note": "",
      "since": "1990-01-05",
      "rank_pct": 27,
      "changes": {
-      "4w": -0.04,
-      "13w": -0.31,
-      "52w": 0.02
+      "4w": -0.02,
+      "13w": -0.36,
+      "52w": 0.07
      },
      "change_kind": "abs",
-     "move4_rank_pct": 12,
+     "move4_rank_pct": 6,
      "chart": [
-      [
-       "2023-12-29",
-       -1.52
-      ],
       [
        "2024-01-05",
        -1.42
@@ -2582,6 +2578,10 @@
       [
        "2026-12-18",
        0.56
+      ],
+      [
+       "2026-12-25",
+       0.57
       ]
      ],
      "inverted": false,
@@ -2593,9 +2593,9 @@
    ],
    "explainer": "The 2-year yield tracks where the bond market expects the Federal Reserve's rate to be over the next two years. The 10-year reflects long-run growth and inflation expectations. When the gap between them turns negative (an inverted curve), the market expects rate cuts, usually because it expects a slowdown. Inversions have come before most U.S. recessions of the past 50 years, with lead times from months to about two years, and some false alarms.",
    "takeaway": [
-    "The 2-year yield is 4.81% and is up 5 bp over 13 weeks; the 10-year is 4.98% and is little changed.",
-    "The 10-year pays 0.17 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
-    "The shape of the curve barely changed over 13 weeks."
+    "The 2-year yield is 4.86% and is up 5 bp over 13 weeks; the 10-year is 5.02% and is down 15 bp.",
+    "The 10-year pays 0.16 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
+    "The gap narrowed by 20 bp over 13 weeks (a flattening curve): short-term rates rose faster than long-term ones, which usually means markets expect the Federal Reserve to keep rates high."
    ]
   },
   {
@@ -4542,17 +4542,17 @@
      "name": "Gold fund (GLD)",
      "unit": "USD",
      "as_of": "2026-12-21",
-     "value": 331.96,
+     "value": 331.35,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 94,
      "changes": {
-      "4w": -0.73,
-      "13w": -15.62,
-      "52w": -20.34
+      "4w": -0.91,
+      "13w": -15.77,
+      "52w": -20.49
      },
      "change_kind": "pct",
-     "move4_rank_pct": 14,
+     "move4_rank_pct": 18,
      "chart": [
       [
        "2024-01-05",
@@ -5176,7 +5176,7 @@
       ],
       [
        "2026-12-25",
-       331.96
+       331.35
       ]
      ]
     },
@@ -6466,7 +6466,7 @@
     }
    ],
    "takeaway": [
-    "Gold fund (GLD) is down 15.6% over 13 weeks and 20.3% lower than a year ago.",
+    "Gold fund (GLD) is down 15.8% over 13 weeks and 20.5% lower than a year ago.",
     "Gold held by GLD is little changed over 4 weeks: money flowing in."
    ]
   },
@@ -6478,17 +6478,17 @@
      "name": "Oil fund (USO)",
      "unit": "USD",
      "as_of": "2026-12-21",
-     "value": 137.15,
+     "value": 137.96,
      "note": "Price including dividends.",
      "since": "2006-04-14",
      "rank_pct": 54,
      "changes": {
-      "4w": -0.45,
-      "13w": -7.54,
-      "52w": 100.28
+      "4w": 0.14,
+      "13w": -6.99,
+      "52w": 101.46
      },
      "change_kind": "pct",
-     "move4_rank_pct": 5,
+     "move4_rank_pct": 1,
      "chart": [
       [
        "2024-01-05",
@@ -7112,7 +7112,7 @@
       ],
       [
        "2026-12-25",
-       137.15
+       137.96
       ]
      ]
     },
@@ -7760,7 +7760,7 @@
     }
    ],
    "takeaway": [
-    "Oil fund (USO) is down 7.5% over 13 weeks and 100.3% higher than a year ago.",
+    "Oil fund (USO) is down 7.0% over 13 weeks and 101.5% higher than a year ago.",
     "Hedge funds, WTI crude futures: net short (betting on a fall), lower than 99% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
@@ -7772,17 +7772,17 @@
      "name": "S&P 500 fund (SPY)",
      "unit": "USD",
      "as_of": "2026-12-21",
-     "value": 729.24,
+     "value": 731.53,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 98,
      "changes": {
-      "4w": 0.45,
-      "13w": -5.15,
-      "52w": 6.81
+      "4w": 0.77,
+      "13w": -4.85,
+      "52w": 7.15
      },
      "change_kind": "pct",
-     "move4_rank_pct": 8,
+     "move4_rank_pct": 12,
      "chart": [
       [
        "2024-01-05",
@@ -7926,7 +7926,7 @@
       ],
       [
        "2024-09-06",
-       524.85
+       524.84
       ],
       [
        "2024-09-13",
@@ -8406,7 +8406,7 @@
       ],
       [
        "2026-12-25",
-       729.24
+       731.53
       ]
      ]
     },
@@ -8414,17 +8414,17 @@
      "name": "Nasdaq-100 fund (QQQ)",
      "unit": "USD",
      "as_of": "2026-12-21",
-     "value": 674.49,
+     "value": 677.99,
      "note": "Price including dividends.",
      "since": "2006-01-06",
-     "rank_pct": 97,
+     "rank_pct": 98,
      "changes": {
-      "4w": 3.61,
-      "13w": -9.4,
-      "52w": 8.48
+      "4w": 4.15,
+      "13w": -8.93,
+      "52w": 9.04
      },
      "change_kind": "pct",
-     "move4_rank_pct": 49,
+     "move4_rank_pct": 57,
      "chart": [
       [
        "2024-01-05",
@@ -8620,7 +8620,7 @@
       ],
       [
        "2024-12-06",
-       521.2
+       521.21
       ],
       [
        "2024-12-13",
@@ -9048,7 +9048,7 @@
       ],
       [
        "2026-12-25",
-       674.49
+       677.99
       ]
      ]
     },
@@ -11622,8 +11622,8 @@
     }
    ],
    "takeaway": [
-    "S&P 500 fund (SPY) is down 5.2% over 13 weeks and 6.8% higher than a year ago.",
-    "Nasdaq-100 fund (QQQ) is down 9.4% over 13 weeks and 8.5% higher than a year ago."
+    "S&P 500 fund (SPY) is down 4.8% over 13 weeks and 7.2% higher than a year ago.",
+    "Nasdaq-100 fund (QQQ) is down 8.9% over 13 weeks and 9.0% higher than a year ago."
    ]
   },
   {
@@ -11632,9 +11632,9 @@
    "explainer": "Big banks' prime-brokerage desks lend to hedge funds and see their trades. Their notes go to clients first and reach Reuters, the FT, Barron's and others days later. This strip counts those stories and shows the newest; it measures how much the press is talking about positioning, not the positions themselves.",
    "items": [],
    "loudness": {
-    "count": 0,
+    "count": 2,
     "baseline": 9.5,
-    "ratio": 0.0,
+    "ratio": 0.21,
     "label": "quieter than usual"
    },
    "weeks": [
@@ -11736,14 +11736,32 @@
     ],
     [
      "2026-12-20",
-     6
+     8
     ],
     [
      "2026-12-27",
-     0
+     2
     ]
    ],
    "stories": [
+    {
+     "date": "2026-12-21",
+     "outlet": "BigGo Finance",
+     "title": "Dimon Warns: Invisible Leverage at Record Highs, Market Faces Potential 'Financial Shock' at Any Moment",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IS2plUnRmS2hrelpSWEU4UExidkNKZEJaM2duUHEwUXhOSzFNVkhQYkFsTmVCbl9LemQzQ25UTHZmcTJCNHk2TXFLcVBRRnJiX3l1RkhQM0dfZlJjYjZNTkxycXpxMFo4X0hVSnR0Y1RRMGVrUUE?oc=5",
+     "banks": "",
+     "direction": "",
+     "extreme": true
+    },
+    {
+     "date": "2026-12-20",
+     "outlet": "HedgeCo.Net",
+     "title": "Hedge Funds Cut Equity Exposure to 2009 Lows While Private Funds Hit Record Closes. Are Allocators De-Risking or Just Trading Daily Marks for Lockups?",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYktSbEgzX3JURVV2RWdLUzVtSG5KRzdKSFQyUS1yVHdHN2RWbWdHSDFBQl95VUgySWRzUmRQdDRPMWxJRUVoc3hOSDBYVENGdG40blVVSG5fUHpjM1I3aWhkSUJlQjZsSlFPa05DcU9uSUFjZ25VQWg2NGptdU1lUVV3SVJHSmhnenF5NW1tcHJBUDNFLXBLVjlIX0p4d1FFcHdBb1gzWTJ0OWpLVHVFUXBaTER5R0U4TlM1aw?oc=5",
+     "banks": "",
+     "direction": "selling",
+     "extreme": true
+    },
     {
      "date": "2026-12-17",
      "outlet": "Business Insider Africa",
@@ -11754,39 +11772,21 @@
      "extreme": true
     },
     {
-     "date": "2026-12-15",
-     "outlet": "HedgeCo.Net",
-     "title": "Hedge Funds Cut Gross Leverage to a One-Year Low and Sell Tech in Every Region, Goldman Prime Data Shows",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUG42MkFqU1YtaElJVUpaX3ItNmFqQlRJalFSVUxkZVBfblJLaVFjb3huN2hRbGVkNEMwUk5oNjZER2NWNDliTlJkS2lfak9jSWdHNWZDdW16TWZBTWtjT0dsV2I0U1NkeTdLb1ZTcEVabV9icTAyXzBMYjRwa0xUYUtMOGNkUG0zRDVXTWFVQWNkWF9rZFNaQktiNklMYnBKQTV2SUpTNHdpVldYUnNweERGb01IRHFZMnFqRGU5SldXVUtBTFUteVdnZDE3dFAtNGNkVzZnSnI?oc=5",
+     "date": "2026-12-21",
+     "outlet": "Longbridge",
+     "title": "AI: Both the Catalyst for Success and the Cause of Failure! Goldman Sachs Reviews Hedge Funds in 2026",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50WnM1WHc5VU5BVGxHZGFQc1RCTXNIaHJiWUlIb3gyUnl2Y3J2X3JNYUMxQmJvRzNZb0hTZ1JtcDlJNVZvYlJQUFdvTGktQnlmcVE?oc=5",
+     "banks": "Goldman Sachs",
+     "direction": "",
+     "extreme": false
+    },
+    {
+     "date": "2026-12-18",
+     "outlet": "BigGo Finance",
+     "title": "Hedge Funds Slash South Korean Semiconductor Holdings; Goldman Sachs Says Valuations at Historic Lows",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ub2lSSUhQYkZuMklXVTdRUFNkTkZCbWVUdERiYkstMllmRmxoSEFEN21ZbjhlaDItb1V0cW9iTVpZWGdfZTR6SlBJeURYeHNKclgwbFRzVURNTUdIak9xU0s2ZDB3V2xOS0J3V3VaVm9YcmJYbnc?oc=5",
      "banks": "Goldman Sachs",
      "direction": "selling",
-     "extreme": false
-    },
-    {
-     "date": "2026-12-12",
-     "outlet": "Yahoo Finance UK",
-     "title": "Goldman Sachs Reports Renewed Hedge Fund Buying of Global Equities as Net Leverage Rises to 71.4%",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSkdCMmRCb1oxOER2MjhGenlJX1psSGFta3EyVm5LZWJBU210Y3lQN0lua1VJdlFPZTVMc1paQ09wdzVBaElac3dqRS1nR1NPZk1Fd3ExRV8zLXJyUmlmSF9VTk4yNVpQYjM4amc2RGRvSmNuU1BBUU1wQ1BCWEZncW1vVW42RUd1UWFocQ?oc=5",
-     "banks": "Goldman Sachs",
-     "direction": "buying",
-     "extreme": false
-    },
-    {
-     "date": "2026-12-18",
-     "outlet": "Hedgeweek",
-     "title": "RBC targets $48bn prime brokerage market with US and European expansion",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMkJTaWs4ZWJRcW1scDdiU2NCS21SbGVnd1VOOGpDNWJCUDc5YXdpT0VmSk5KMW1tMUVDQVlRdU5rMzFNN1NrNEFaWVAxN1pWU01ybkpzUzJPSm0wN2Uxd1lETldMSzlvYmgzMUtKR3BrV09QajE5c3kzZEp1clRBRVd4S0JrWndOT004ZE5Ga25Ba3lDS0NwZlFCdm0tdw?oc=5",
-     "banks": "",
-     "direction": "",
-     "extreme": false
-    },
-    {
-     "date": "2026-12-18",
-     "outlet": "AD HOC NEWS",
-     "title": "Royal Bank of Canada stock launches prime brokerage expansion",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUlZqWHBfU05rWjVDc2I5cGlIUk9kMVlwMWh4LVNFQ1dvWU5PY3BQRjhhcE9helpQUVJKTzlmWlBRX0E2SjJrTngtcld1QW5pMGgwVktGUWhacFcxUGxSeWVtY2FKOTRzaEdvMEdxcUR6NzlRVlNIenhJWVlRem5kS3JzYVlnYUo4ZVpyM0J0aUJTd1Q5a0NJVjhTbGwyaXA2Y3F1cDBYQWtHZjBuMUJ6aksxTmJ6QUR5MEluMjU5RXFGQQ?oc=5",
-     "banks": "",
-     "direction": "",
      "extreme": false
     }
    ],
@@ -11814,8 +11814,8 @@
     }
    ],
    "takeaway": [
-    "0 distinct positioning stories this week: quieter than usual (a usual week has 9.5).",
-    "Record-type wording in the last two weeks: \"The number of hedge funds betting against Magnificent 7 stocks hit a 2026 record last month\" (Business Insider Africa, 2026-12-17)."
+    "2 distinct positioning stories this week: quieter than usual (a usual week has 9.5).",
+    "Record-type wording in the last two weeks: \"Dimon Warns: Invisible Leverage at Record Highs, Market Faces Potential 'Financial Shock' at Any Moment\" (BigGo Finance, 2026-12-21)."
    ]
   },
   {
@@ -11839,13 +11839,13 @@
      "name": "Korea: total exports",
      "kind": "trade",
      "period": "2026-12",
-     "window": "first 10 days",
-     "value": 62.06,
+     "window": "first 20 days",
+     "value": 83.51,
      "note": "The earliest read each month: the first 10 days, the first 20, then the full month. Already in U.S. dollars.",
      "previous": {
-      "period": "2026-11",
-      "window": "",
-      "value": 100.22
+      "period": "2026-12",
+      "window": "first 10 days",
+      "value": 62.06
      }
     },
     {
@@ -11865,7 +11865,7 @@
    ],
    "explainer": "Growth compared with the same period a year earlier, from the lab's existing Taiwan, Korea and Japan data. Strong readings here mostly reflect AI-hardware demand.",
    "takeaway": [
-    "Compared with the same period last year: Taiwan 46% higher; Korea 62% higher; Japan 12% higher (9% in U.S. dollars)."
+    "Compared with the same period last year: Taiwan 46% higher; Korea 84% higher; Japan 12% higher (9% in U.S. dollars)."
    ]
   }
  ],
