@@ -1,7 +1,7 @@
 # CFTC positioning brief, week of 2026-12-16
 
 - Latest week in the data: 2026-12-16
-- Latest week that should be published by 2026-12-22: 2026-12-15
+- Latest week that should be published by 2026-12-23: 2026-12-15
 - Status: current
 
 | Market | Who | Net | Change from last week | Move bigger than % of past weekly moves | Net higher than % of past weeks | Net a year earlier | Flag |
