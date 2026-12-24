@@ -2605,17 +2605,17 @@
      "name": "Dollar fund (UUP)",
      "unit": "USD",
      "as_of": "2026-12-24",
-     "value": 29.67,
+     "value": 29.68,
      "note": "Price including dividends.",
      "since": "2007-03-02",
      "rank_pct": 100,
      "changes": {
-      "4w": -0.17,
-      "13w": 3.67,
-      "52w": 10.01
+      "4w": -0.13,
+      "13w": 3.7,
+      "52w": 10.05
      },
      "change_kind": "pct",
-     "move4_rank_pct": 7,
+     "move4_rank_pct": 6,
      "chart": [
       [
        "2024-01-05",
@@ -3239,7 +3239,7 @@
       ],
       [
        "2026-12-25",
-       29.67
+       29.68
       ]
      ]
     },
@@ -4529,7 +4529,7 @@
     }
    ],
    "takeaway": [
-    "Dollar fund (UUP) is up 3.7% over 13 weeks and 10.0% higher than a year ago."
+    "Dollar fund (UUP) is up 3.7% over 13 weeks and 10.1% higher than a year ago."
    ]
   },
   {
@@ -4540,17 +4540,17 @@
      "name": "Gold fund (GLD)",
      "unit": "USD",
      "as_of": "2026-12-24",
-     "value": 333.54,
+     "value": 332.44,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 94,
      "changes": {
-      "4w": -0.26,
-      "13w": -15.22,
-      "52w": -19.96
+      "4w": -0.59,
+      "13w": -15.5,
+      "52w": -20.23
      },
      "change_kind": "pct",
-     "move4_rank_pct": 4,
+     "move4_rank_pct": 11,
      "chart": [
       [
        "2024-01-05",
@@ -5174,7 +5174,7 @@
       ],
       [
        "2026-12-25",
-       333.54
+       332.44
       ]
      ]
     },
@@ -6464,7 +6464,7 @@
     }
    ],
    "takeaway": [
-    "Gold fund (GLD) is down 15.2% over 13 weeks and 20.0% lower than a year ago.",
+    "Gold fund (GLD) is down 15.5% over 13 weeks and 20.2% lower than a year ago.",
     "Gold held by GLD is up 0.9% over 4 weeks: money flowing in."
    ]
   },
@@ -6476,17 +6476,17 @@
      "name": "Oil fund (USO)",
      "unit": "USD",
      "as_of": "2026-12-24",
-     "value": 136.18,
+     "value": 136.02,
      "note": "Price including dividends.",
      "since": "2006-04-14",
      "rank_pct": 54,
      "changes": {
-      "4w": -1.15,
-      "13w": -8.19,
-      "52w": 98.86
+      "4w": -1.27,
+      "13w": -8.3,
+      "52w": 98.63
      },
      "change_kind": "pct",
-     "move4_rank_pct": 11,
+     "move4_rank_pct": 12,
      "chart": [
       [
        "2024-01-05",
@@ -7110,7 +7110,7 @@
       ],
       [
        "2026-12-25",
-       136.18
+       136.02
       ]
      ]
     },
@@ -7758,7 +7758,7 @@
     }
    ],
    "takeaway": [
-    "Oil fund (USO) is down 8.2% over 13 weeks and 98.9% higher than a year ago.",
+    "Oil fund (USO) is down 8.3% over 13 weeks and 98.6% higher than a year ago.",
     "Hedge funds, WTI crude futures: net long (betting on a rise), lower than 97% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
@@ -7770,17 +7770,17 @@
      "name": "S&P 500 fund (SPY)",
      "unit": "USD",
      "as_of": "2026-12-24",
-     "value": 739.14,
+     "value": 740.23,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 98,
      "changes": {
-      "4w": 1.82,
-      "13w": -3.86,
-      "52w": 8.26
+      "4w": 1.97,
+      "13w": -3.72,
+      "52w": 8.42
      },
      "change_kind": "pct",
-     "move4_rank_pct": 33,
+     "move4_rank_pct": 37,
      "chart": [
       [
        "2024-01-05",
@@ -8056,7 +8056,7 @@
       ],
       [
        "2025-04-25",
-       539.9
+       539.89
       ],
       [
        "2025-05-02",
@@ -8404,7 +8404,7 @@
       ],
       [
        "2026-12-25",
-       739.14
+       740.23
       ]
      ]
     },
@@ -8412,17 +8412,17 @@
      "name": "Nasdaq-100 fund (QQQ)",
      "unit": "USD",
      "as_of": "2026-12-24",
-     "value": 682.43,
+     "value": 680.84,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 98,
      "changes": {
-      "4w": 5.01,
-      "13w": -8.18,
-      "52w": 9.95
+      "4w": 4.77,
+      "13w": -8.39,
+      "52w": 9.69
      },
      "change_kind": "pct",
-     "move4_rank_pct": 67,
+     "move4_rank_pct": 64,
      "chart": [
       [
        "2024-01-05",
@@ -8846,7 +8846,7 @@
       ],
       [
        "2026-01-09",
-       623.43
+       623.44
       ],
       [
        "2026-01-16",
@@ -9046,7 +9046,7 @@
       ],
       [
        "2026-12-25",
-       682.43
+       680.84
       ]
      ]
     },
@@ -11620,8 +11620,8 @@
     }
    ],
    "takeaway": [
-    "S&P 500 fund (SPY) is down 3.9% over 13 weeks and 8.3% higher than a year ago.",
-    "Nasdaq-100 fund (QQQ) is down 8.2% over 13 weeks and 9.9% higher than a year ago."
+    "S&P 500 fund (SPY) is down 3.7% over 13 weeks and 8.4% higher than a year ago.",
+    "Nasdaq-100 fund (QQQ) is down 8.4% over 13 weeks and 9.7% higher than a year ago."
    ]
   },
   {
@@ -11630,9 +11630,9 @@
    "explainer": "Big banks' prime-brokerage desks lend to hedge funds and see their trades. Their notes go to clients first and reach Reuters, the FT, Barron's and others days later. This strip counts those stories and shows the newest; it measures how much the press is talking about positioning, not the positions themselves.",
    "items": [],
    "loudness": {
-    "count": 2,
+    "count": 3,
     "baseline": 9.5,
-    "ratio": 0.21,
+    "ratio": 0.32,
     "label": "quieter than usual"
    },
    "weeks": [
@@ -11738,7 +11738,7 @@
     ],
     [
      "2026-12-27",
-     2
+     3
     ]
    ],
    "stories": [
@@ -11770,21 +11770,21 @@
      "extreme": true
     },
     {
+     "date": "2026-12-24",
+     "outlet": "The Dark Side Of The Boom",
+     "title": "Morgan Stanley\u2019s Hedge Fund Christmas Inventory: Out of Memory, Short Nuclear and Loaded Up on Healthcare",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTm5sT0JrZDJpSmFzMDNmRW10UW9OQlNPZ1RhbEJhYnN4bFNaa0NZZ0p4XzAxM2ZLU3pfOGFhZEZFX3lVWDVTdkE0cEF2ZUdaZHAtaHhIM0dBTDEwbFZPS2pabzRXWWhDVW1DaHNxTVRtNjhoRXlmVHpaYkJCeVlYRm1PZlN3ZUE?oc=5",
+     "banks": "Morgan Stanley",
+     "direction": "buying",
+     "extreme": false
+    },
+    {
      "date": "2026-12-21",
      "outlet": "Longbridge",
      "title": "AI: Both the Catalyst for Success and the Cause of Failure! Goldman Sachs Reviews Hedge Funds in 2026",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50WnM1WHc5VU5BVGxHZGFQc1RCTXNIaHJiWUlIb3gyUnl2Y3J2X3JNYUMxQmJvRzNZb0hTZ1JtcDlJNVZvYlJQUFdvTGktQnlmcVE?oc=5",
      "banks": "Goldman Sachs",
      "direction": "",
-     "extreme": false
-    },
-    {
-     "date": "2026-12-18",
-     "outlet": "BigGo Finance",
-     "title": "Hedge Funds Slash South Korean Semiconductor Holdings; Goldman Sachs Says Valuations at Historic Lows",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ub2lSSUhQYkZuMklXVTdRUFNkTkZCbWVUdERiYkstMllmRmxoSEFEN21ZbjhlaDItb1V0cW9iTVpZWGdfZTR6SlBJeURYeHNKclgwbFRzVURNTUdIak9xU0s2ZDB3V2xOS0J3V3VaVm9YcmJYbnc?oc=5",
-     "banks": "Goldman Sachs",
-     "direction": "selling",
      "extreme": false
     }
    ],
@@ -11812,7 +11812,7 @@
     }
    ],
    "takeaway": [
-    "2 distinct positioning stories this week: quieter than usual (a usual week has 9.5).",
+    "3 distinct positioning stories this week: quieter than usual (a usual week has 9.5).",
     "Record-type wording in the last two weeks: \"Dimon Warns: Invisible Leverage at Record Highs, Market Faces Potential 'Financial Shock' at Any Moment\" (BigGo Finance, 2026-12-21)."
    ]
   },
