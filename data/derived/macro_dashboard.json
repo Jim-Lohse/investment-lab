@@ -7888,7 +7888,7 @@
       ],
       [
        "2024-07-05",
-       538.72
+       538.71
       ],
       [
        "2024-07-12",
@@ -8846,7 +8846,7 @@
       ],
       [
        "2026-01-09",
-       623.44
+       623.43
       ],
       [
        "2026-01-16",
@@ -11630,10 +11630,10 @@
    "explainer": "Big banks' prime-brokerage desks lend to hedge funds and see their trades. Their notes go to clients first and reach Reuters, the FT, Barron's and others days later. This strip counts those stories and shows the newest; it measures how much the press is talking about positioning, not the positions themselves.",
    "items": [],
    "loudness": {
-    "count": 3,
+    "count": 5,
     "baseline": 9.5,
-    "ratio": 0.32,
-    "label": "quieter than usual"
+    "ratio": 0.53,
+    "label": "about normal"
    },
    "weeks": [
     [
@@ -11738,7 +11738,7 @@
     ],
     [
      "2026-12-27",
-     3
+     5
     ]
    ],
    "stories": [
@@ -11779,11 +11779,11 @@
      "extreme": false
     },
     {
-     "date": "2026-12-21",
-     "outlet": "Longbridge",
-     "title": "AI: Both the Catalyst for Success and the Cause of Failure! Goldman Sachs Reviews Hedge Funds in 2026",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50WnM1WHc5VU5BVGxHZGFQc1RCTXNIaHJiWUlIb3gyUnl2Y3J2X3JNYUMxQmJvRzNZb0hTZ1JtcDlJNVZvYlJQUFdvTGktQnlmcVE?oc=5",
-     "banks": "Goldman Sachs",
+     "date": "2026-12-24",
+     "outlet": "KuCoin",
+     "title": "HSBC and JPMorgan Analyze Systemic Positions and AI Debt as S&P 500 Approaches 7,400",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTkNuelVQaXozQWdxa1cweDAybDZVOVpSXzJMZDBHVHpvMHFIRFJkMWNKS2NfR1Brc1hRb3BVLUJqYWMxTlBpRHp5SHJPa3VEZE5hVVFQeEZkUWJJZzNkdEdaTFllODV1LTJCbXhCUWtWMlNtaHR1QjdhdGc5N2NrTjdqcGROZjNWVlVrVmNwcW8tcVR4UDIyY1h1ekFYZjMtV1cwTm9qVnd1T29ZTVFHaGpDN0VyY2dEWVE?oc=5",
+     "banks": "JPMorgan",
      "direction": "",
      "extreme": false
     }
@@ -11805,7 +11805,7 @@
     }
    ],
    "takeaway": [
-    "3 distinct positioning stories this week: quieter than usual (a usual week has 9.5).",
+    "5 distinct positioning stories this week: about normal (a usual week has 9.5).",
     "Record-type wording in the last two weeks: \"Dimon Warns: Invisible Leverage at Record Highs, Market Faces Potential 'Financial Shock' at Any Moment\" (BigGo Finance, 2026-12-21)."
    ]
   },
