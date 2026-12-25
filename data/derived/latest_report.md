@@ -1,6 +1,6 @@
 # Demand-signal snapshot: Taiwan monthly revenue + Korea exports + Japan + U.S. trade
 
-_Generated 2026-12-24 by `signals/compute_signals.py`._
+_Generated 2026-12-25 by `signals/compute_signals.py`._
 _Derived data; the underlying records in `data/` are the source of truth._
 
 ## Taiwan monthly revenue — 2026-11
@@ -58,53 +58,53 @@ _YoY in yen is what MOF publishes. YoY in USD restates the same series at the re
 
 | Period | Window | Source | Item | JPY m | YoY % (yen) | YoY % (USD) | FX pt | YoY % (MOF) |
 |---|---|---|---|---:|---:|---:|---:|---:|
-| 2026-11 | D10 | press_release | BAL:Grand Total | -541506 | 371.32 | 357.95 | 13.37 | 273.70 |
-| 2026-11 | D10 | press_release | E:Grand Total | 3418332 | 20.05 | 16.64 | 3.41 | 20.20 |
-| 2026-11 | D10 | press_release | I:Grand Total | 3959838 | 33.67 | 29.88 | 3.79 | 32.40 |
 | 2026-11 | D20 | press_release | BAL:Grand Total | -1108567 | 208.49 | 200.05 | 8.44 | 175.50 |
 | 2026-11 | D20 | press_release | E:Grand Total | 7326130 | 16.44 | 13.26 | 3.18 | 16.50 |
 | 2026-11 | D20 | press_release | I:Grand Total | 8434697 | 26.82 | 23.35 | 3.47 | 26.10 |
-| 2026-11 | MONTH | press_release | BAL:Grand Total | -1216590 | -484.15 | -474.74 | -9.41 |  |
-| 2026-11 | MONTH | press_release | E:(IC) | 655191 | 53.46 | 49.70 | 3.76 | 53.60 |
-| 2026-11 | MONTH | press_release | E:ELECTRICAL MEASURING | 216998 | 22.12 | 19.13 | 2.99 | 22.10 |
-| 2026-11 | MONTH | press_release | E:Grand Total | 10829568 | 11.54 | 8.81 | 2.73 | 11.50 |
-| 2026-11 | MONTH | press_release | E:SCIENTIFIC, OPTICAL INST | 255783 | 8.85 | 6.19 | 2.66 | 8.90 |
-| 2026-11 | MONTH | press_release | E:SEMICON MACHINERY ETC | 492556 | 29.89 | 26.71 | 3.18 | 29.90 |
-| 2026-11 | MONTH | press_release | E:SEMICONDUCTORS ETC | 848989 | 47.13 | 43.53 | 3.60 | 47.20 |
+| 2026-11 | MONTH | press_release | BAL:Grand Total | -1221972 | -485.85 | -476.40 | -9.45 |  |
+| 2026-11 | MONTH | press_release | E:(IC) | 655203 | 53.46 | 49.71 | 3.75 | 53.60 |
+| 2026-11 | MONTH | press_release | E:ELECTRICAL MEASURING | 216991 | 22.11 | 19.12 | 2.99 | 22.10 |
+| 2026-11 | MONTH | press_release | E:Grand Total | 10823562 | 11.47 | 8.75 | 2.72 | 11.50 |
+| 2026-11 | MONTH | press_release | E:SCIENTIFIC, OPTICAL INST | 255780 | 8.85 | 6.19 | 2.66 | 8.90 |
+| 2026-11 | MONTH | press_release | E:SEMICON MACHINERY ETC | 492559 | 29.89 | 26.71 | 3.18 | 29.90 |
+| 2026-11 | MONTH | press_release | E:SEMICONDUCTORS ETC | 849001 | 47.13 | 43.53 | 3.60 | 47.20 |
 | 2026-11 | MONTH | press_release | E:TELEPHONY, TELEGRAPHY | 36392 | 26.71 | 23.61 | 3.10 | 26.70 |
 | 2026-11 | MONTH | press_release | I:(IC) | 564085 | 64.78 | 60.75 | 4.03 | 64.70 |
-| 2026-11 | MONTH | press_release | I:ELECTRICAL MEASURING | 108703 | 11.65 | 8.92 | 2.73 | 11.40 |
-| 2026-11 | MONTH | press_release | I:Grand Total | 12046158 | 28.25 | 25.11 | 3.14 | 27.50 |
-| 2026-11 | MONTH | press_release | I:SCIENTIFIC, OPTICAL INST | 235611 | 8.93 | 6.26 | 2.67 | 8.70 |
+| 2026-11 | MONTH | press_release | I:ELECTRICAL MEASURING | 108732 | 11.68 | 8.95 | 2.73 | 11.40 |
+| 2026-11 | MONTH | press_release | I:Grand Total | 12045534 | 28.24 | 25.10 | 3.14 | 27.50 |
+| 2026-11 | MONTH | press_release | I:SCIENTIFIC, OPTICAL INST | 235636 | 8.94 | 6.27 | 2.67 | 8.70 |
 | 2026-11 | MONTH | press_release | I:SEMICONDUCTORS ETC | 621324 | 58.32 | 54.45 | 3.87 | 58.30 |
-| 2026-11 | MONTH | press_release | I:TELEPHONY, TELEGRAPHY | 435449 | -3.05 | -5.42 | 2.37 | -3.10 |
-| 2026-10 | MONTH | timeseries:world_exports_by_commodity | E:半導体等製造装置 | 544155 | 49.68 | 43.55 | 6.13 |  |
-| 2026-10 | MONTH | timeseries:world_exports_by_commodity | E:半導体等電子部品 | 929565 | 49.68 | 43.55 | 6.13 |  |
-| 2026-10 | MONTH | timeseries:world_exports_by_commodity | E:科学光学機器 | 268287 | 20.98 | 16.03 | 4.95 |  |
-| 2026-10 | MONTH | timeseries:world_exports_by_commodity | E:総額 | 11765501 | 20.47 | 15.54 | 4.93 |  |
-| 2026-10 | MONTH | timeseries:world_imports_by_commodity | I:半導体等電子部品 | 580332 | 60.03 | 53.47 | 6.56 |  |
-| 2026-10 | MONTH | timeseries:world_imports_by_commodity | I:科学光学機器 | 244310 | 10.85 | 6.31 | 4.54 |  |
-| 2026-10 | MONTH | timeseries:world_imports_by_commodity | I:総額 | 12246223 | 22.35 | 17.34 | 5.01 |  |
-| 2026-10 | MONTH | estat_hs:DETAILED | E:HS280461 | 3735 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:DETAILED | E:HS3818 | 75518 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:DETAILED | E:HS8486 | 544155 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:DETAILED | E:HS8517 | 32259 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:DETAILED | E:HS8541 | 155440 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:DETAILED | E:HS8542 | 770772 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:DETAILED | E:HS854470 | 12484 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:DETAILED | E:HS9001 | 36357 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:DETAILED | E:HS9013 | 11445 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:PROV9 | I:HS280461 | 17724 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:PROV9 | I:HS3818 | 17808 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:PROV9 | I:HS8486 | 110287 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:PROV9 | I:HS8517 | 521406 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:PROV9 | I:HS8541 | 50980 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:PROV9 | I:HS8542 | 526290 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:PROV9 | I:HS854470 | 3964 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:PROV9 | I:HS9001 | 34295 |  |  |  |  |
-| 2026-10 | MONTH | estat_hs:PROV9 | I:HS9013 | 14495 |  |  |  |  |
+| 2026-11 | MONTH | press_release | I:TELEPHONY, TELEGRAPHY | 435451 | -3.05 | -5.42 | 2.37 | -3.10 |
+| 2026-12 | D10 | press_release | BAL:Grand Total | -957769 | 31.94 | 27.71 | 4.23 | 29.50 |
+| 2026-12 | D10 | press_release | E:Grand Total | 3841496 | 15.08 | 11.39 | 3.69 | 15.10 |
+| 2026-12 | D10 | press_release | I:Grand Total | 4799265 | 18.09 | 14.30 | 3.79 | 17.70 |
+| 2026-11 | MONTH | timeseries:world_exports_by_commodity | E:半導体等製造装置 | 492559 | 29.89 | 26.71 | 3.18 |  |
+| 2026-11 | MONTH | timeseries:world_exports_by_commodity | E:半導体等電子部品 | 849001 | 47.22 | 43.62 | 3.60 |  |
+| 2026-11 | MONTH | timeseries:world_exports_by_commodity | E:科学光学機器 | 255780 | 8.85 | 6.19 | 2.66 |  |
+| 2026-11 | MONTH | timeseries:world_exports_by_commodity | E:総額 | 10823562 | 11.48 | 8.75 | 2.73 |  |
+| 2026-11 | MONTH | timeseries:world_imports_by_commodity | I:半導体等電子部品 | 621324 | 58.31 | 54.43 | 3.88 |  |
+| 2026-11 | MONTH | timeseries:world_imports_by_commodity | I:科学光学機器 | 235636 | 8.77 | 6.11 | 2.66 |  |
+| 2026-11 | MONTH | timeseries:world_imports_by_commodity | I:総額 | 12045534 | 28.10 | 24.97 | 3.13 |  |
+| 2026-11 | MONTH | estat_hs:DETAILED | E:HS280461 | 3533 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:DETAILED | E:HS3818 | 67057 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:DETAILED | E:HS8486 | 492559 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:DETAILED | E:HS8517 | 29203 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:DETAILED | E:HS8541 | 137813 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:DETAILED | E:HS8542 | 707929 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:DETAILED | E:HS854470 | 6239 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:DETAILED | E:HS9001 | 37996 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:DETAILED | E:HS9013 | 10802 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:PROV9 | I:HS280461 | 10892 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:PROV9 | I:HS3818 | 19874 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:PROV9 | I:HS8486 | 96036 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:PROV9 | I:HS8517 | 408612 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:PROV9 | I:HS8541 | 50499 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:PROV9 | I:HS8542 | 568613 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:PROV9 | I:HS854470 | 3031 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:PROV9 | I:HS9001 | 38934 |  |  |  |  |
+| 2026-11 | MONTH | estat_hs:PROV9 | I:HS9013 | 13300 |  |  |  |  |
 
-_Reference rate, newest window stored: 159.01 yen per USD (2026-11)._
+_Reference rate, newest window stored: 160.76 yen per USD (2026-12)._
 
 ## U.S. trade by HTS code (Census) — demand side
 

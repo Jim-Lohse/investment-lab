@@ -1,4 +1,4 @@
-# Positioning brief, 2026-12-24 (U.S. Eastern)
+# Positioning brief, 2026-12-25 (U.S. Eastern)
 
 Stories counted: 162 (of 814 rows collected; the rest failed the relevance filter). This week (from 2026-12-21): 3 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
 
@@ -24,7 +24,6 @@ Stories counted: 162 (of 814 rows collected; the rest failed the relevance filte
 | Dates | Event | Basis |
 |---|---|---|
 | 2026-12-24 to 2026-12-31 | Quarter-end rebalancing window: pension and index funds reset their stock and bond mix, and banks publish estimates of the buying or selling this forces (larger at quarter-end) | last 5 trading days of the month |
-| 2026-12-24 | Estimated: FINRA short interest published (shares sold short as of 2026-12-15) | estimate, 7 business days after settlement; FINRA's calendar governs |
 | 2027-01-12 | Estimated: FINRA short interest published (shares sold short as of 2026-12-31) | estimate, 7 business days after settlement; FINRA's calendar governs |
 
 Federal Reserve meeting dates are not loaded yet (calendar.fomc_decision_dates in signals/config/positioning.json).
