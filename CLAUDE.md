@@ -10,6 +10,20 @@ closing sentence below instead. The full specification for the daily summary
 is `signals/DAILY_SUMMARY.md`; where that file and a prompt disagree, that
 file wins.
 
+## Verify before presenting
+
+Check everything against a current source before presenting it to Jim for a
+decision or an action. Do not answer from memory: training knowledge has a
+cutoff, and people, jobs and companies change after it. It applies to people
+and job leads and equally to securities: whether a
+company is public or private, has been acquired or trades under a given
+ticker, and how a security can be bought, each checked against the exchange
+listing, an SEC filing or the company's investor page.
+
+If a claim cannot be checked, leave it out. Labelling it "not checked" does not
+make it acceptable to present. For networking contacts and job leads, follow
+the vet-contacts-and-jobs skill.
+
 ## Reporting after pipeline or workflow work
 
 When a task produces data — a fetcher run, a workflow dispatch, a backfill, a
