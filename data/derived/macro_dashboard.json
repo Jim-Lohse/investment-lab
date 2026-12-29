@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "headlines": [
   "The 2-year yield is 4.85% and is little changed over 13 weeks; the 10-year is 5.04% and is down 24 bp.",
   "The 10-year pays 0.19 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
@@ -2604,18 +2604,18 @@
     {
      "name": "Dollar fund (UUP)",
      "unit": "USD",
-     "as_of": "2026-12-28",
-     "value": 29.78,
+     "as_of": "2026-12-29",
+     "value": 29.82,
      "note": "Price including dividends.",
      "since": "2007-03-02",
      "rank_pct": 100,
      "changes": {
-      "4w": -0.77,
-      "13w": 3.08,
-      "52w": 9.85
+      "4w": -0.63,
+      "13w": 3.22,
+      "52w": 10.0
      },
      "change_kind": "pct",
-     "move4_rank_pct": 31,
+     "move4_rank_pct": 26,
      "chart": [
       [
        "2024-01-12",
@@ -3239,7 +3239,7 @@
       ],
       [
        "2027-01-01",
-       29.78
+       29.82
       ]
      ]
     },
@@ -4529,7 +4529,7 @@
     }
    ],
    "takeaway": [
-    "Dollar fund (UUP) is up 3.1% over 13 weeks and 9.8% higher than a year ago."
+    "Dollar fund (UUP) is up 3.2% over 13 weeks and 10.0% higher than a year ago."
    ]
   },
   {
@@ -4539,18 +4539,18 @@
     {
      "name": "Gold fund (GLD)",
      "unit": "USD",
-     "as_of": "2026-12-28",
-     "value": 329.02,
+     "as_of": "2026-12-29",
+     "value": 326.46,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 94,
      "changes": {
-      "4w": -5.16,
-      "13w": -13.45,
-      "52w": -17.39
+      "4w": -5.89,
+      "13w": -14.12,
+      "52w": -18.03
      },
      "change_kind": "pct",
-     "move4_rank_pct": 73,
+     "move4_rank_pct": 79,
      "chart": [
       [
        "2024-01-12",
@@ -5174,30 +5174,26 @@
       ],
       [
        "2027-01-01",
-       329.02
+       326.46
       ]
      ]
     },
     {
      "name": "Gold held by GLD",
      "unit": "tonnes",
-     "as_of": "2026-12-24",
-     "value": 1036.93,
+     "as_of": "2026-12-28",
+     "value": 1036.36,
      "note": "Money into or out of GLD, measured in gold held. Tested: money moving in or out tends to keep moving the same way for weeks.",
      "since": "2004-11-19",
      "rank_pct": 71,
      "changes": {
-      "4w": 0.88,
-      "13w": -1.67,
-      "52w": -3.19
+      "4w": 0.19,
+      "13w": -1.83,
+      "52w": -2.7
      },
      "change_kind": "pct",
-     "move4_rank_pct": 25,
+     "move4_rank_pct": 5,
      "chart": [
-      [
-       "2024-01-05",
-       869.6
-      ],
       [
        "2024-01-12",
        863.84
@@ -5817,6 +5813,10 @@
       [
        "2026-12-25",
        1036.93
+      ],
+      [
+       "2027-01-01",
+       1036.36
       ]
      ]
     },
@@ -6464,8 +6464,8 @@
     }
    ],
    "takeaway": [
-    "Gold fund (GLD) is down 13.4% over 13 weeks and 17.4% lower than a year ago.",
-    "Gold held by GLD is up 0.9% over 4 weeks: money flowing in."
+    "Gold fund (GLD) is down 14.1% over 13 weeks and 18.0% lower than a year ago.",
+    "Gold held by GLD is little changed over 4 weeks: money flowing in."
    ]
   },
   {
@@ -6475,18 +6475,18 @@
     {
      "name": "Oil fund (USO)",
      "unit": "USD",
-     "as_of": "2026-12-28",
-     "value": 135.5,
+     "as_of": "2026-12-29",
+     "value": 134.58,
      "note": "Price including dividends.",
      "since": "2006-04-14",
      "rank_pct": 53,
      "changes": {
-      "4w": -2.22,
-      "13w": -8.05,
-      "52w": 96.49
+      "4w": -2.89,
+      "13w": -8.68,
+      "52w": 95.16
      },
      "change_kind": "pct",
-     "move4_rank_pct": 20,
+     "move4_rank_pct": 24,
      "chart": [
       [
        "2024-01-12",
@@ -7110,7 +7110,7 @@
       ],
       [
        "2027-01-01",
-       135.5
+       134.58
       ]
      ]
     },
@@ -7758,7 +7758,7 @@
     }
    ],
    "takeaway": [
-    "Oil fund (USO) is down 8.1% over 13 weeks and 96.5% higher than a year ago.",
+    "Oil fund (USO) is down 8.7% over 13 weeks and 95.2% higher than a year ago.",
     "Hedge funds, WTI crude futures: net long (betting on a rise), lower than 97% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
@@ -7769,18 +7769,18 @@
     {
      "name": "S&P 500 fund (SPY)",
      "unit": "USD",
-     "as_of": "2026-12-28",
-     "value": 738.58,
+     "as_of": "2026-12-29",
+     "value": 736.43,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 98,
      "changes": {
-      "4w": 1.77,
-      "13w": -3.72,
-      "52w": 9.31
+      "4w": 1.48,
+      "13w": -4.0,
+      "52w": 8.99
      },
      "change_kind": "pct",
-     "move4_rank_pct": 33,
+     "move4_rank_pct": 27,
      "chart": [
       [
        "2024-01-12",
@@ -7920,7 +7920,7 @@
       ],
       [
        "2024-09-06",
-       524.85
+       524.84
       ],
       [
        "2024-09-13",
@@ -8052,7 +8052,7 @@
       ],
       [
        "2025-04-25",
-       539.89
+       539.9
       ],
       [
        "2025-05-02",
@@ -8404,25 +8404,25 @@
       ],
       [
        "2027-01-01",
-       738.58
+       736.43
       ]
      ]
     },
     {
      "name": "Nasdaq-100 fund (QQQ)",
      "unit": "USD",
-     "as_of": "2026-12-28",
-     "value": 678.67,
+     "as_of": "2026-12-29",
+     "value": 677.49,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 97,
      "changes": {
-      "4w": 3.89,
-      "13w": -9.3,
-      "52w": 11.26
+      "4w": 3.71,
+      "13w": -9.46,
+      "52w": 11.07
      },
      "change_kind": "pct",
-     "move4_rank_pct": 54,
+     "move4_rank_pct": 51,
      "chart": [
       [
        "2024-01-12",
@@ -8526,7 +8526,7 @@
       ],
       [
        "2024-07-05",
-       489.65
+       489.64
       ],
       [
        "2024-07-12",
@@ -8842,7 +8842,7 @@
       ],
       [
        "2026-01-09",
-       623.43
+       623.44
       ],
       [
        "2026-01-16",
@@ -9046,7 +9046,7 @@
       ],
       [
        "2027-01-01",
-       678.67
+       677.49
       ]
      ]
     },
@@ -11620,8 +11620,8 @@
     }
    ],
    "takeaway": [
-    "S&P 500 fund (SPY) is down 3.7% over 13 weeks and 9.3% higher than a year ago.",
-    "Nasdaq-100 fund (QQQ) is down 9.3% over 13 weeks and 11.3% higher than a year ago."
+    "S&P 500 fund (SPY) is down 4.0% over 13 weeks and 9.0% higher than a year ago.",
+    "Nasdaq-100 fund (QQQ) is down 9.5% over 13 weeks and 11.1% higher than a year ago."
    ]
   },
   {
