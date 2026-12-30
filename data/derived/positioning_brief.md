@@ -1,6 +1,6 @@
 # Positioning brief, 2026-12-30 (U.S. Eastern)
 
-Stories counted: 166 (of 831 rows collected; the rest failed the relevance filter). This week (from 2026-12-28): 0 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
+Stories counted: 168 (of 837 rows collected; the rest failed the relevance filter). This week (from 2026-12-28): 2 distinct stories; usual week (median of up to 12 earlier weeks): 9.5; reading: quieter than usual.
 
 | Search | This week | Usual week |
 |---|---|---|
@@ -8,14 +8,15 @@ Stories counted: 166 (of 831 rows collected; the rest failed the relevance filte
 | Reuters HEDGE FLOW column | 0 | 0.0 |
 | Goldman Hedge Fund Trend Monitor and VIP basket | 0 | 0.0 |
 | Morgan Stanley prime brokerage (MSPB) | 0 | 0.0 |
-| Weekly prime-desk leverage notes | 0 | 6.5 |
+| Weekly prime-desk leverage notes | 2 | 6.5 |
 | JPMorgan-sourced hedge fund data | 0 | 1.0 |
 
 ## Stories this week
 
 | Date | Outlet | Headline | Bank | Direction | Record-type wording |
 |---|---|---|---|---|---|
-| - | - | No stories this week | - | - | - |
+| 2026-12-30 | Bloomberg | [Banking’s Hedge Fund Business Mints Record $56 Billion in Year Its Architect Died](https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGt1c01Qczk1aEhfaVl4eGZlNk8xVU8wRWRqeXBZdkRxYWhPUC0yaTFvVWRYR0xKdDdIb0xhR2djdW5NSlZ2elhCUnJzZXNJT2hoUWFpeEI4OXRrQVZJMUVFdkFVSWpDRnRaalUtUFJvVnFUZFl1TjB5c3FyUVFfb1AzZEFiRmFwakpXOVFReERNaWpXU0U0ZHNSejdoUDNRR3pQbU5KRndDRF9PcnBNN2Yyaw?oc=5) | - | - | yes |
+| 2026-12-29 | kalkine.co.uk | [Hedge Funds Navigate a Volatile Cross-Asset Backdrop as Dispersion Creates Opportunities](https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGE0eGxLSFVKcnpKUnZrRU93OE40QmtnZzQ1c0gyOERfbTRuQ1F1b0NxYW93Sy1PdjBUV0FIc2dqVXlacEdfQlJMQndOaXRHZkk1MF9EelM0TEVDOW5Lb2hUbzRKcGNfTVNpOWJJUXJSem5iZXgzV0cxby1xM2FRTFpwTV96QzF5NF84TEZlQkxFWnN4REwzeGpCS05iSVN1Z2hJbjQ4M2dTUjBWY1lTdUVZVkxZalVzdm9QOGdZdkR2bjBkUTVn?oc=5) | - | - | - |
 
 ## Coming up (next 21 days)
 
