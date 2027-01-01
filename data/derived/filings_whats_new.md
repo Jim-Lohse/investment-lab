@@ -1,6 +1,6 @@
 # Foreign company filings: what's new
 
-Run date 2027-01-01. New means first seen since 2027-01-01T16:03:59Z.
+Run date 2027-01-01. New means first seen since 2027-01-01T20:52:14Z.
 
 ## Bottom line
 
