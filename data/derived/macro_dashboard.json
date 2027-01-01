@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "headlines": [
   "The 2-year yield is 4.98% and is up 15 bp over 13 weeks; the 10-year is 5.21% and is down 7 bp.",
   "The 10-year pays 0.23 percentage points more than the 2-year, so the curve is not inverted; it has been positive since September 2024.",
   "Hedge funds, WTI crude futures: net short (betting on a fall), lower than 99% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when.",
-  "Compared with the same period last year: Taiwan 46% higher; Korea 84% higher; Japan 15% higher (11% in U.S. dollars)."
+  "Compared with the same period last year: Taiwan 46% higher; Korea 103% higher; Japan 15% higher (11% in U.S. dollars)."
  ],
  "panels": [
   {
@@ -2605,17 +2605,17 @@
      "name": "Dollar fund (UUP)",
      "unit": "USD",
      "as_of": "2026-12-31",
-     "value": 30.11,
+     "value": 30.12,
      "note": "Price including dividends.",
      "since": "2007-03-02",
      "rank_pct": 100,
      "changes": {
-      "4w": 0.33,
-      "13w": 4.22,
-      "52w": 11.07
+      "4w": 0.37,
+      "13w": 4.26,
+      "52w": 11.1
      },
      "change_kind": "pct",
-     "move4_rank_pct": 14,
+     "move4_rank_pct": 15,
      "chart": [
       [
        "2024-01-12",
@@ -3239,7 +3239,7 @@
       ],
       [
        "2027-01-01",
-       30.11
+       30.12
       ]
      ]
     },
@@ -4529,7 +4529,7 @@
     }
    ],
    "takeaway": [
-    "Dollar fund (UUP) is up 4.2% over 13 weeks and 11.1% higher than a year ago."
+    "Dollar fund (UUP) is up 4.3% over 13 weeks and 11.1% higher than a year ago."
    ]
   },
   {
@@ -4540,17 +4540,17 @@
      "name": "Gold fund (GLD)",
      "unit": "USD",
      "as_of": "2026-12-31",
-     "value": 327.39,
+     "value": 326.88,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 94,
      "changes": {
-      "4w": -5.63,
-      "13w": -13.88,
-      "52w": -17.8
+      "4w": -5.77,
+      "13w": -14.01,
+      "52w": -17.93
      },
      "change_kind": "pct",
-     "move4_rank_pct": 76,
+     "move4_rank_pct": 78,
      "chart": [
       [
        "2024-01-12",
@@ -5174,14 +5174,14 @@
       ],
       [
        "2027-01-01",
-       327.39
+       326.88
       ]
      ]
     },
     {
      "name": "Gold held by GLD",
      "unit": "tonnes",
-     "as_of": "2026-12-30",
+     "as_of": "2026-12-31",
      "value": 1034.36,
      "note": "Money into or out of GLD, measured in gold held. Tested: money moving in or out tends to keep moving the same way for weeks.",
      "since": "2004-11-19",
@@ -6464,7 +6464,7 @@
     }
    ],
    "takeaway": [
-    "Gold fund (GLD) is down 13.9% over 13 weeks and 17.8% lower than a year ago.",
+    "Gold fund (GLD) is down 14.0% over 13 weeks and 17.9% lower than a year ago.",
     "Gold held by GLD is little changed over 4 weeks: money flowing out."
    ]
   },
@@ -6476,17 +6476,17 @@
      "name": "Oil fund (USO)",
      "unit": "USD",
      "as_of": "2026-12-31",
-     "value": 136.42,
+     "value": 136.25,
      "note": "Price including dividends.",
      "since": "2006-04-14",
      "rank_pct": 54,
      "changes": {
-      "4w": -1.56,
-      "13w": -7.43,
-      "52w": 97.82
+      "4w": -1.68,
+      "13w": -7.55,
+      "52w": 97.58
      },
      "change_kind": "pct",
-     "move4_rank_pct": 14,
+     "move4_rank_pct": 15,
      "chart": [
       [
        "2024-01-12",
@@ -7110,7 +7110,7 @@
       ],
       [
        "2027-01-01",
-       136.42
+       136.25
       ]
      ]
     },
@@ -7758,7 +7758,7 @@
     }
    ],
    "takeaway": [
-    "Oil fund (USO) is down 7.4% over 13 weeks and 97.8% higher than a year ago.",
+    "Oil fund (USO) is down 7.5% over 13 weeks and 97.6% higher than a year ago.",
     "Hedge funds, WTI crude futures: net short (betting on a fall), lower than 99% of weeks since 2006, a crowded position. Crowding shows where a sharp reversal could start, not when."
    ]
   },
@@ -7770,17 +7770,17 @@
      "name": "S&P 500 fund (SPY)",
      "unit": "USD",
      "as_of": "2026-12-31",
-     "value": 722.35,
+     "value": 723.41,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 97,
      "changes": {
-      "4w": -0.46,
-      "13w": -5.84,
-      "52w": 6.91
+      "4w": -0.32,
+      "13w": -5.7,
+      "52w": 7.07
      },
      "change_kind": "pct",
-     "move4_rank_pct": 8,
+     "move4_rank_pct": 6,
      "chart": [
       [
        "2024-01-12",
@@ -7884,7 +7884,7 @@
       ],
       [
        "2024-07-05",
-       538.71
+       538.72
       ],
       [
        "2024-07-12",
@@ -8052,7 +8052,7 @@
       ],
       [
        "2025-04-25",
-       539.89
+       539.9
       ],
       [
        "2025-05-02",
@@ -8404,7 +8404,7 @@
       ],
       [
        "2027-01-01",
-       722.35
+       723.41
       ]
      ]
     },
@@ -8412,17 +8412,17 @@
      "name": "Nasdaq-100 fund (QQQ)",
      "unit": "USD",
      "as_of": "2026-12-31",
-     "value": 661.54,
+     "value": 662.52,
      "note": "Price including dividends.",
      "since": "2006-01-06",
      "rank_pct": 97,
      "changes": {
-      "4w": 1.27,
-      "13w": -11.59,
-      "52w": 8.45
+      "4w": 1.42,
+      "13w": -11.46,
+      "52w": 8.62
      },
      "change_kind": "pct",
-     "move4_rank_pct": 19,
+     "move4_rank_pct": 21,
      "chart": [
       [
        "2024-01-12",
@@ -8842,7 +8842,7 @@
       ],
       [
        "2026-01-09",
-       623.44
+       623.43
       ],
       [
        "2026-01-16",
@@ -9046,7 +9046,7 @@
       ],
       [
        "2027-01-01",
-       661.54
+       662.52
       ]
      ]
     },
@@ -11620,8 +11620,8 @@
     }
    ],
    "takeaway": [
-    "S&P 500 fund (SPY) is down 5.8% over 13 weeks and 6.9% higher than a year ago.",
-    "Nasdaq-100 fund (QQQ) is down 11.6% over 13 weeks and 8.4% higher than a year ago."
+    "S&P 500 fund (SPY) is down 5.7% over 13 weeks and 7.1% higher than a year ago.",
+    "Nasdaq-100 fund (QQQ) is down 11.5% over 13 weeks and 8.6% higher than a year ago."
    ]
   },
   {
@@ -11790,13 +11790,6 @@
    ],
    "calendar": [
     {
-     "start": "2026-12-24",
-     "end": "2026-12-31",
-     "kind": "rebalance",
-     "label": "Quarter-end rebalancing window: pension and index funds reset their stock and bond mix, and banks publish estimates of the buying or selling this forces (larger at quarter-end)",
-     "basis": "last 5 trading days of the month"
-    },
-    {
      "start": "2027-01-12",
      "end": "2027-01-12",
      "kind": "short_interest",
@@ -11844,13 +11837,13 @@
      "name": "Korea: total exports",
      "kind": "trade",
      "period": "2026-12",
-     "window": "first 20 days",
-     "value": 83.51,
+     "window": "",
+     "value": 103.27,
      "note": "The earliest read each month: the first 10 days, the first 20, then the full month. Already in U.S. dollars.",
      "previous": {
       "period": "2026-12",
-      "window": "first 10 days",
-      "value": 62.06
+      "window": "first 20 days",
+      "value": 83.51
      }
     },
     {
@@ -11870,7 +11863,7 @@
    ],
    "explainer": "Growth compared with the same period a year earlier, from the lab's existing Taiwan, Korea and Japan data. Strong readings here mostly reflect AI-hardware demand.",
    "takeaway": [
-    "Compared with the same period last year: Taiwan 46% higher; Korea 84% higher; Japan 15% higher (11% in U.S. dollars).",
+    "Compared with the same period last year: Taiwan 46% higher; Korea 103% higher; Japan 15% higher (11% in U.S. dollars).",
     "About 4 points of Japan's export growth is only the weaker yen; the dollar figure is the truer read of demand."
    ]
   }
