@@ -1,4 +1,4 @@
-# What's new — signals run 2027-01-01
+# What's new — signals run 2027-01-02
 
 ## No flags this run
 

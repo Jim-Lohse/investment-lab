@@ -1,8 +1,8 @@
 # CFTC positioning brief, week of 2026-12-28
 
 - Latest week in the data: 2026-12-28
-- Latest week that should be published by 2027-01-01: 2026-12-22
-- Status: current
+- Latest week that should be published by 2027-01-02: 2026-12-29
+- Status: STALE
 
 | Market | Who | Net | Change from last week | Move bigger than % of past weekly moves | Net higher than % of past weeks | Net a year earlier | Flag |
 |---|---|---|---|---|---|---|---|
